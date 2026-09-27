@@ -2,7 +2,7 @@
   <span>Справочник по DSL</span>
 </h1>
 <p align="center">
-<img alt="Бобёр Lingvo" src="https://github.com/user-attachments/assets/90c21bfa-be7c-44b8-85b1-6d41b9210606" />
+[[https://github.com/yozhic/DSL-Reference/blob/master/source/images/titul-logo.png]]
 </p>
 <p align="center">
   <span align="center"><b>Версия 1.1.1</b></span>
