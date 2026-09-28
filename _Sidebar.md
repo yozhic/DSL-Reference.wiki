@@ -9,14 +9,14 @@
 </details>
 <details><summary>Что такое DSL</summary>
 
-- [О языке DSL](https://github.com/yozhic/DSL-Reference/wiki/Preface#о-языке-dsl)
-- [О формате DSL](https://github.com/yozhic/DSL-Reference/wiki/Preface#о-формате-dsl)
-- [Ограничения формата DSL](https://github.com/yozhic/DSL-Reference/wiki/Preface#ограничения-формата-dsl)
+- [О языке DSL](https://github.com/yozhic/DSL-Reference/wiki/DSL#о-языке-dsl)
+- [О формате DSL](https://github.com/yozhic/DSL-Reference/wiki/DSL#о-формате-dsl)
+- [Ограничения формата DSL](https://github.com/yozhic/DSL-Reference/wiki/DSL#ограничения-формата-dsl)
 </details>
 <details><summary>О создании словарей DSL</summary>
 
-- [Простой словарь DSL](https://github.com/yozhic/DSL-Reference/wiki/Preface#простой-словарь-dsl)  
-- [Форматированный словарь DSL](https://github.com/yozhic/DSL-Reference/wiki/Preface#форматированный-словарь-dsl)  
-- [Рекомендуемые инструменты](https://github.com/yozhic/DSL-Reference/wiki/Preface#рекомендуемые-инструменты)  
-- [Рекомендуемая литература](https://github.com/yozhic/DSL-Reference/wiki/Preface#рекомендуемая-литература)  
+- [Простой словарь DSL](https://github.com/yozhic/DSL-Reference/wiki/Creation#простой-словарь-dsl)  
+- [Форматированный словарь DSL](https://github.com/yozhic/DSL-Reference/wiki/Creation#форматированный-словарь-dsl)  
+- [Рекомендуемые инструменты](https://github.com/yozhic/DSL-Reference/wiki/Creation#рекомендуемые-инструменты)  
+- [Рекомендуемая литература](https://github.com/yozhic/DSL-Reference/wiki/Creation#рекомендуемая-литература)  
 </details>
