@@ -1,4 +1,4 @@
-# Справочник по DSL
+# <a href="https://github.com/yozhic/DSL-Reference/wiki/Home">Справочник по DSL</a>
 
 <details><summary><a href="https://github.com/yozhic/DSL-Reference/wiki/Preface">Предисловие</a></summary>
 
