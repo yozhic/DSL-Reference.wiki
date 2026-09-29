@@ -29,3 +29,9 @@
 - [Файл иконки](https://github.com/yozhic/DSL-Reference/wiki/Structure#файл-иконки)  
 - [Вспомогательный словарь аббревиатур](https://github.com/yozhic/DSL-Reference/wiki/Structure#вспомогательный-словарь-аббревиатур)  
 </details>
+<details><summary><a href="https://github.com/yozhic/DSL-Reference/wiki/Entry">Структура словарной статьи</a></summary>
+
+- [Словарная статья](https://github.com/yozhic/DSL-Reference/wiki/Entry#словарная-статья)  
+- [Заголовок статьи](https://github.com/yozhic/DSL-Reference/wiki/Entry#заголовок-статьи)  
+- [Тело статьи](https://github.com/yozhic/DSL-Reference/wiki/Entry#тело-статьи)  
+</details>
