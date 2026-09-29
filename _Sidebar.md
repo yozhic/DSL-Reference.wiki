@@ -41,8 +41,8 @@
 - [Метасимволы и литералы](https://github.com/yozhic/DSL-Reference/wiki/TagAbout#метасимволы-и-литералы)  
 - [Общий синтаксис](https://github.com/yozhic/DSL-Reference/wiki/TagAbout#общий-синтаксис)  
 </details>
-<details><summary><a href="https://github.com/yozhic/DSL-Reference/wiki/TagFormat">Тэги форматирования текста</a></summary>
 
+[Тэги форматирования текста](https://github.com/yozhic/DSL-Reference/wiki/TagFormat)  
 - [Тэг `[b] [/b]`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#тэг-b-b)  
 - [Тэг `[i] [/i]`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#тэг-i-i)  
 - [Тэг `[u] [/u]`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#тэг-u-u)  
@@ -53,4 +53,3 @@
 - [Тэг `['] [/']`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#тэг--)  
 - [Тэг `[br]`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#тэг-br)  
 - [Команда `^`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#команда-^)  
-</details>
