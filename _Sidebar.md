@@ -51,5 +51,5 @@
 - [Тэг `[sub] [/sub]`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#тэг-sub-sub)  
 - [Тэг `[m] [/m]`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#тэг-m-m)  
 - [Тэг `['] [/']`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#тэг--)  
-- [Тэг `[br]`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#тэг-br) [[https://github.com/yozhic/DSL-Reference/blob/master/source/images/ninja.png]]  
+- [Тэг `[br]`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#тэг-br) 🥷  
 - [Команда `^`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#команда-^)  
