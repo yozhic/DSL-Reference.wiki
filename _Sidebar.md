@@ -35,3 +35,22 @@
 - [Заголовок статьи](https://github.com/yozhic/DSL-Reference/wiki/Entry#заголовок-статьи)  
 - [Тело статьи](https://github.com/yozhic/DSL-Reference/wiki/Entry#тело-статьи)  
 </details>
+<details><summary><a href="https://github.com/yozhic/DSL-Reference/wiki/TagAbout">О тэгах DSL</a></summary>
+
+- [Устройство тэгов](https://github.com/yozhic/DSL-Reference/wiki/TagAbout#устройство-тэгов)  
+- [Метасимволы и литералы](https://github.com/yozhic/DSL-Reference/wiki/TagAbout#метасимволы-и-литералы)  
+- [Общий синтаксис](https://github.com/yozhic/DSL-Reference/wiki/TagAbout#общий-синтаксис)  
+</details>
+<details><summary><a href="https://github.com/yozhic/DSL-Reference/wiki/TagFormat">Тэги форматирования текста</a></summary>
+
+- [Тэг `[b] [/b]`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#тэг-b-b)  
+- [Тэг `[i] [/i]`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#тэг-i-i)  
+- [Тэг `[u] [/u]`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#тэг-u-u)  
+- [Тэг `[c] [/c]`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#тэг-c-c)  
+- [Тэг `[sup] [/sup]`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#тэг-sup-sup)  
+- [Тэг `[sub] [/sub]`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#тэг-sub-sub)  
+- [Тэг `[m] [/m]`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#тэг-m-m)  
+- [Тэг `['] [/']`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#тэг--)  
+- [Тэг `[br]`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#тэг-br)  
+- [Команда `^`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#команда-^)  
+</details>
