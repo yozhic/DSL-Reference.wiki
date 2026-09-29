@@ -20,3 +20,12 @@
 - [Рекомендуемые инструменты](https://github.com/yozhic/DSL-Reference/wiki/Creation#рекомендуемые-инструменты)  
 - [Рекомендуемая литература](https://github.com/yozhic/DSL-Reference/wiki/Creation#рекомендуемая-литература)  
 </details>
+<details><summary><a href="https://github.com/yozhic/DSL-Reference/wiki/Structure">Строение словаря DSL</a></summary>
+
+- [Общие сведения](https://github.com/yozhic/DSL-Reference/wiki/Structure#общие-сведения)  
+- [Наименование файлов словаря](https://github.com/yozhic/DSL-Reference/wiki/Structure#наименование-файлов-словаря)  
+- [Файл основного текста](https://github.com/yozhic/DSL-Reference/wiki/Structure#файл-основного-текста)  
+- [Файл аннотации](https://github.com/yozhic/DSL-Reference/wiki/Structure#файл-аннотации)  
+- [Файл иконки](https://github.com/yozhic/DSL-Reference/wiki/Structure#файл-иконки)  
+- [Вспомогательный словарь аббревиатур](https://github.com/yozhic/DSL-Reference/wiki/Structure#вспомогательный-словарь-аббревиатур)  
+</details>
