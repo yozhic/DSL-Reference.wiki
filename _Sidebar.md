@@ -98,6 +98,6 @@
 - [Директива `#CONTENTS_LANGUAGE`](Directives#директива-contents_language)  
 - [Директива `#SOURCE_CODE_PAGE`](Directives#директива-source_code_page)  
 - [Директива `#INCLUDE`](Directives#директива-include)  
-- [Директива `#ICON_FILE`](Directives#директива-icon_file)  
+- [Директива `#ICON_FILE`](Directives#директива-icon_file) 🥷  
 - [Директива `#LANGUAGE`](Directives#директива-language)  
 - [Директива `#FULL_NAME`](Directives#директива-full_name)  
