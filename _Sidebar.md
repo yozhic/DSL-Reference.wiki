@@ -52,7 +52,7 @@
 - [Тэг `[m] [/m]`](TagFormat#тэг-m-m)  
 - [Тэг `['] [/']`](TagFormat#тэг--)  
 - [Тэг `[br]`](TagFormat#тэг-br) 🥷  
-- [Команда `^`](TagFormat#команда-^)  
+- [Команда `^`](TagFormat#команда-)  
 
 [Тэги словарной структуры](TagStructure)  
 - [Тэг `[p] [/p]`](TagStructure#тэг-pp)  
