@@ -68,3 +68,11 @@
 - [Тэг `[trn1] [/trn1]`](TagSearch#тэг-trn1trn1) 🥷  
 - [Тэг `[!trs] [/!trs]`](TagSearch#тэг-trstrs)  
 - [Тэг `[lang] [/lang]`](TagSearch#тэг-langlang)  
+
+[Тэги мультимедиа](TagMultimedia)  
+- [Тэг `[s] [/s]`](TagMultimedia#тэг-ss)  
+  - [Изображения](TagMultimedia#изображения)
+  - [Звук](TagMultimedia#звук)
+  - [Видео](TagMultimedia#видео)
+- [Тэг `[video] [/video]`](TagMultimedia#тэг-videovideo) 🥷  
+- [Тэг `[preview] [/preview]`](TagMultimedia#тэг-previewpreview) 🥷  
