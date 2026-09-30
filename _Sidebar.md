@@ -59,3 +59,12 @@
 - [Тэг `[t] [/t]`](TagStructure#тэг-tt) 🥷  
 - [Тэг `[*] [/*]`](TagStructure#тэг-)  
 - [Команда `@`](TagStructure#команда-)  
+
+[Тэги поисковой обработки](TagSearch)  
+- [Общие характеристики](TagSearch#общие-характеристики)  
+- [Тэг `[ex] [/ex]`](TagSearch#тэг-exex)  
+- [Тэг `[com] [/com]`](TagSearch#тэг-comcom)  
+- [Тэг `[trn] [/trn]`](TagSearch#тэг-trntrn)  
+- [Тэг `[trn1] [/trn1]`](TagSearch#тэг-trn1trn1) 🥷  
+- [Тэг `[!trs] [/!trs]`](TagSearch#тэг-trstrs)  
+- [Тэг `[lang] [/lang]`](TagSearch#тэг-langlang)  
