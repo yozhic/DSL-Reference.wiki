@@ -53,3 +53,9 @@
 - [Тэг `['] [/']`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#тэг--)  
 - [Тэг `[br]`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#тэг-br) 🥷  
 - [Команда `^`](https://github.com/yozhic/DSL-Reference/wiki/TagFormat#команда-^)  
+
+[Тэги словарной структуры](TagStructure)  
+- [Тэг `[p] [/p]`](TagStructure#тэг-pp)  
+- [Тэг `[t] [/t]`](TagStructure#тэг-tt) 🥷  
+- [Тэг `[*] [/*]`](TagStructure#тэг-)  
+- [Команда `@`](TagStructure#команда-)  
