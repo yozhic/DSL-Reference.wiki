@@ -82,3 +82,11 @@
 - [Тэг `<< >>`](TagLinks#тэг-)  
 - [Тэг `[ref] [/ref]`](TagLinks#тэг-refref)  
 - [Тэг `[url] [/url]`](TagLinks#тэг-urlurl)  
+
+[Служебные тэги и команды](TagService)  
+- [Тэг `{{ }}`](TagService#h2com)  
+- [Команда `( )`](TagService#h2alt)  
+- [Команда `{ }`](TagService#h2hid)  
+- [Команда `~`](TagService#h2tld)  
+- [Команда `\`](TagService#h2bsl)  
+- [Команда `#`](TagService#h2num)  
