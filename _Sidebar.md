@@ -76,3 +76,9 @@
   - [Видео](TagMultimedia#видео)
 - [Тэг `[video] [/video]`](TagMultimedia#тэг-videovideo) 🥷  
 - [Тэг `[preview] [/preview]`](TagMultimedia#тэг-previewpreview) 🥷  
+
+[Ссылки](TagLinks)  
+- [Общие характеристики](TagLinks#общие-характеристики)  
+- [Тэг `<< >>`](TagLinks#тэг-)  
+- [Тэг `[ref] [/ref]`](TagLinks#тэг-refref)  
+- [Тэг `[url] [/url]`](TagLinks#тэг-urlurl)  
