@@ -3,220 +3,234 @@
 
 Всего в цветовой палитре DSL насчитывается 136 цветов. Наименования цветов соответствуют наименованиям из т.н. безопасной палитры Netscape, известны они также под именем _web-цвета_. Для удобства поиска нужного цвета, палитра в данном разделе отсортирована четырьмя разными способами:  
 
+[Ключевые цвета](#ключевые-цвета)  
 [Сортировка по группам оттенков](#сортировка-по-группам-оттенков)  
 [Сортировка по цветовой гамме (первый способ)](#сортировка-по-цветовой-гамме-(первый-способ))  
 [Сортировка по цветовой гамме (второй способ)](#сортировка-по-цветовой-гамме-(второй-способ))  
 [Сортировка по алфавиту](#сортировка-по-алфавиту)  
 
 
+## Ключевые цвета
+
+Палитра | Color | Цвет | Образец
+:------ |:----- |:---- |:-------
+$\color{Black}\text{█████}$ | Black   | Черный | $\color{Black}\text{Текст цвета Black}$
+$\color{Gray}\text{█████}$ | Gray    | Серый | $\color{Gray}\text{Текст цвета Gray}$
+$\color{Silver}\text{█████}$ | Silver  | Серебряный | $\color{Silver}\text{Текст цвета Silver}$
+$\color{White}\text{█████}$ | White   | Белый | $\color{White}\text{Текст цвета White}$
+$\color{Magenta}\text{█████}$ | Magenta | Маджента, Фуксия (Пурпурный) | $\color{Magenta}\text{Текст цвета Magenta}$
+$\color{Fuchsia}\text{█████}$ | Fuchsia | Маджента, Фуксия (Пурпурный) | $\color{Fuchsia}\text{Текст цвета Fuchsia}$
+$\color{Purple}\text{█████}$ | Purple  | Пурпурный | $\color{Purple}\text{Текст цвета Purple}$
+$\color{Red}\text{█████}$ | Red     | Красный | $\color{Red}\text{Текст цвета Red}$
+$\color{Maroon}\text{█████}$ | Maroon  | Коричнево-малиновый | $\color{Maroon}\text{Текст цвета Maroon}$
+$\color{Yellow}\text{█████}$ | Yellow  | Желтый | $\color{Yellow}\text{Текст цвета Yellow}$
+$\color{Olive}\text{█████}$ | Olive   | Оливковый | $\color{Olive}\text{Текст цвета Olive}$
+$\color{Lime}\text{█████}$ | Lime    | Лайм | $\color{Lime}\text{Текст цвета Lime}$
+$\color{Green}\text{█████}$ | Green   | Зеленый | $\color{Green}\text{Текст цвета Green}$
+$\color{Cyan}\text{█████}$ | Cyan    | Циан, Цвет морской волны | $\color{Cyan}\text{Текст цвета Cyan}$
+$\color{Aqua}\text{█████}$ | Aqua    | Циан, Цвет морской волны | $\color{Aqua}\text{Текст цвета Aqua}$
+$\color{Teal}\text{█████}$ | Teal    | Цвет окраски птицы чирок (Сине-зеленый) | $\color{Teal}\text{Текст цвета Teal}$
+$\color{Blue}\text{█████}$ | Blue    | Синий | $\color{Blue}\text{Текст цвета Blue}$
+$\color{Navy}\text{█████}$ | Navy    | Темно-синий (Цвет формы морских офицеров) | $\color{Navy}\text{Текст цвета Navy}$
+
+
 ## Сортировка по группам оттенков
-
-### Красные тона
-
-Цвет | Образец
-:--- |:-------
-IndianRed   | $\color{IndianRed}\text{Образец текста, выделенного цветом IndianRed}$
-LightCoral  | $\color{LightCoral}\text{Образец текста, выделенного цветом LightCoral}$
-Salmon      | $\color{Salmon}\text{Образец текста, выделенного цветом Salmon}$
-DarkSalmon  | $\color{DarkSalmon}\text{Образец текста, выделенного цветом DarkSalmon}$
-LightSalmon | $\color{LightSalmon}\text{Образец текста, выделенного цветом LightSalmon}$
-Crimson     | $\color{Crimson}\text{Образец текста, выделенного цветом Crimson}$
-Red         | $\color{Red}\text{Образец текста, выделенного цветом Red}$
-FireBrick   | $\color{FireBrick}\text{Образец текста, выделенного цветом FireBrick}$
-DarkRed     | $\color{DarkRed}\text{Образец текста, выделенного цветом DarkRed}$
 
 ### Розовые тона
 
-Цвет | Образец
-:--- |:-------
-Pink            | $\color{Pink}\text{Образец текста, выделенного цветом Pink}$
-LightPink       | $\color{LightPink}\text{Образец текста, выделенного цветом LightPink}$
-HotPink         | $\color{HotPink}\text{Образец текста, выделенного цветом HotPink}$
-DeepPink        | $\color{DeepPink}\text{Образец текста, выделенного цветом DeepPink}$
-MediumVioletRed | $\color{MediumVioletRed}\text{Образец текста, выделенного цветом MediumVioletRed}$
-PaleVioletRed   | $\color{PaleVioletRed}\text{Образец текста, выделенного цветом PaleVioletRed}$
+Палитра | Color | Цвет | Образец
+:------ |:----- |:---- |:-------
+$\color{MediumVioletRed}\text{█████}$ | MediumVioletRed | Умеренный фиолетово-красный | $\color{MediumVioletRed}\text{Текст цвета MediumVioletRed}$
+$\color{DeepPink}\text{█████}$ | DeepPink        | Глубокий розовый | $\color{DeepPink}\text{Текст цвета DeepPink}$
+$\color{PaleVioletRed}\text{█████}$ | PaleVioletRed   | Лиловый | $\color{PaleVioletRed}\text{Текст цвета PaleVioletRed}$
+$\color{HotPink}\text{█████}$ | HotPink         | Ярко-розовый | $\color{HotPink}\text{Текст цвета HotPink}$
+$\color{LightPink}\text{█████}$ | LightPink       | Светло-розовый | $\color{LightPink}\text{Текст цвета LightPink}$
+$\color{Pink}\text{█████}$ | Pink            | Розовый | $\color{Pink}\text{Текст цвета Pink}$
+
+### Красные тона
+
+Палитра | Color | Цвет | Образец
+:------ |:----- |:---- |:-------
+$\color{DarkRed}\text{█████}$ | DarkRed     | Темно-красный | $\color{DarkRed}\text{Текст цвета DarkRed}$
+$\color{Red}\text{█████}$ | Red         | Красный | $\color{Red}\text{Текст цвета Red}$
+$\color{FireBrick}\text{█████}$ | FireBrick   | Огнеупорный кирпич | $\color{FireBrick}\text{Текст цвета FireBrick}$
+$\color{Crimson}\text{█████}$ | Crimson     | Малиновый | $\color{Crimson}\text{Текст цвета Crimson}$
+$\color{IndianRed}\text{█████}$ | IndianRed   | Индийский красный, каштановый | $\color{IndianRed}\text{Текст цвета IndianRed}$
+$\color{LightCoral}\text{█████}$ | LightCoral  | Светлый коралловый | $\color{LightCoral}\text{Текст цвета LightCoral}$
+$\color{Salmon}\text{█████}$ | Salmon      | Сомон | $\color{Salmon}\text{Текст цвета Salmon}$
+$\color{DarkSalmon}\text{█████}$ | DarkSalmon  | Темный сомон | $\color{DarkSalmon}\text{Текст цвета DarkSalmon}$
+$\color{LightSalmon}\text{█████}$ | LightSalmon | Светлый сомон | $\color{LightSalmon}\text{Текст цвета LightSalmon}$
 
 ### Оранжевые тона
 
-Цвет | Образец
-:--- |:-------
-Coral      | $\color{Coral}\text{Образец текста, выделенного цветом Coral}$
-Tomato     | $\color{Tomato}\text{Образец текста, выделенного цветом Tomato}$
-OrangeRed  | $\color{OrangeRed}\text{Образец текста, выделенного цветом OrangeRed}$
-DarkOrange | $\color{DarkOrange}\text{Образец текста, выделенного цветом DarkOrange}$
-Orange     | $\color{Orange}\text{Образец текста, выделенного цветом Orange}$
+Палитра | Color | Цвет | Образец
+:------ |:----- |:---- |:-------
+$\color{OrangeRed}\text{█████}$ | OrangeRed  | Оранжево-красный | $\color{OrangeRed}\text{Текст цвета OrangeRed}$
+$\color{Tomato}\text{█████}$ | Tomato     | Томатный | $\color{Tomato}\text{Текст цвета Tomato}$
+$\color{DarkOrange}\text{█████}$ | DarkOrange | Темно-оранжевый | $\color{DarkOrange}\text{Текст цвета DarkOrange}$
+$\color{Coral}\text{█████}$ | Coral      | Коралловый | $\color{Coral}\text{Текст цвета Coral}$
+$\color{Orange}\text{█████}$ | Orange     | Оранжевый | $\color{Orange}\text{Текст цвета Orange}$
 
 ### Жёлтые тона
 
-Цвет | Образец
-:--- |:-------
-Gold                  | $\color{Gold}\text{Образец текста, выделенного цветом Gold}$
-Yellow                | $\color{Yellow}\text{Образец текста, выделенного цветом Yellow}$
-LightYellow           | $\color{LightYellow}\text{Образец текста, выделенного цветом LightYellow}$
-LemonChiffon          | $\color{LemonChiffon}\text{Образец текста, выделенного цветом LemonChiffon}$
-LightGoldenrodYellow  | $\color{LightGoldenrodYellow}\text{Образец текста, выделенного цветом LightGoldenrodYellow}$
-PapayaWhip            | $\color{PapayaWhip}\text{Образец текста, выделенного цветом PapayaWhip}$
-Moccasin              | $\color{Moccasin}\text{Образец текста, выделенного цветом Moccasin}$
-PeachPuff             | $\color{PeachPuff}\text{Образец текста, выделенного цветом PeachPuff}$
-PaleGoldenrod         | $\color{PaleGoldenrod}\text{Образец текста, выделенного цветом PaleGoldenrod}$
-Khaki                 | $\color{Khaki}\text{Образец текста, выделенного цветом Khaki}$
-DarkKhaki             | $\color{DarkKhaki}\text{Образец текста, выделенного цветом DarkKhaki}$
-
-### Фиолетовые тона
-
-Цвет | Образец
-:--- |:-------
-Lavender       | $\color{Lavender}\text{Образец текста, выделенного цветом Lavender}$
-Thistle        | $\color{Thistle}\text{Образец текста, выделенного цветом Thistle}$
-Plum           | $\color{Plum}\text{Образец текста, выделенного цветом Plum}$
-Violet         | $\color{Violet}\text{Образец текста, выделенного цветом Violet}$
-Orchid         | $\color{Orchid}\text{Образец текста, выделенного цветом Orchid}$
-MediumOrchid   | $\color{MediumOrchid}\text{Образец текста, выделенного цветом MediumOrchid}$
-MediumPurple   | $\color{MediumPurple}\text{Образец текста, выделенного цветом MediumPurple}$
-BlueViolet     | $\color{BlueViolet}\text{Образец текста, выделенного цветом BlueViolet}$
-DarkViolet     | $\color{DarkViolet}\text{Образец текста, выделенного цветом DarkViolet}$
-DarkOrchid     | $\color{DarkOrchid}\text{Образец текста, выделенного цветом DarkOrchid}$
-DarkMagenta    | $\color{DarkMagenta}\text{Образец текста, выделенного цветом DarkMagenta}$
-Purple         | $\color{Purple}\text{Образец текста, выделенного цветом Purple}$
-Indigo         | $\color{Indigo}\text{Образец текста, выделенного цветом Indigo}$
-SlateBlue      | $\color{SlateBlue}\text{Образец текста, выделенного цветом SlateBlue}$
-DarkSlateBlue  | $\color{DarkSlateBlue}\text{Образец текста, выделенного цветом DarkSlateBlue}$
+Палитра | Color | Цвет | Образец
+:------ |:----- |:---- |:-------
+$\color{DarkKhaki}\text{█████}$ | DarkKhaki            | Темный хаки | $\color{DarkKhaki}\text{Текст цвета DarkKhaki}$
+$\color{Gold}\text{█████}$ | Gold                 | Золотой (Золотистый) | $\color{Gold}\text{Текст цвета Gold}$
+$\color{Khaki}\text{█████}$ | Khaki                | Светлый хаки | $\color{Khaki}\text{Текст цвета Khaki}$
+$\color{PeachPuff}\text{█████}$ | PeachPuff            | Темно-персиковый | $\color{PeachPuff}\text{Текст цвета PeachPuff}$
+$\color{Yellow}\text{█████}$ | Yellow               | Желтый | $\color{Yellow}\text{Текст цвета Yellow}$
+$\color{PaleGoldenrod}\text{█████}$ | PaleGoldenrod        | Бледно-золотистый | $\color{PaleGoldenrod}\text{Текст цвета PaleGoldenrod}$
+$\color{Moccasin}\text{█████}$ | Moccasin             | Мокасиновый | $\color{Moccasin}\text{Текст цвета Moccasin}$
+$\color{PapayaWhip}\text{█████}$ | PapayaWhip           | Побег папайи | $\color{PapayaWhip}\text{Текст цвета PapayaWhip}$
+$\color{LightGoldenrodYellow}\text{█████}$ | LightGoldenrodYellow | Светло-желтый золотистый | $\color{LightGoldenrodYellow}\text{Текст цвета LightGoldenrodYellow}$
+$\color{LemonChiffon}\text{█████}$ | LemonChiffon         | Лимонно-кремовый | $\color{LemonChiffon}\text{Текст цвета LemonChiffon}$
+$\color{LightYellow}\text{█████}$ | LightYellow          | Светло-желтый | $\color{LightYellow}\text{Текст цвета LightYellow}$
 
 ### Коричневые тона
 
-Цвет | Образец
-:--- |:-------
-Cornsilk        | $\color{Cornsilk}\text{Образец текста, выделенного цветом Cornsilk}$
-BlanchedAlmond  | $\color{BlanchedAlmond}\text{Образец текста, выделенного цветом BlanchedAlmond}$
-Bisque          | $\color{Bisque}\text{Образец текста, выделенного цветом Bisque}$
-NavajoWhite     | $\color{NavajoWhite}\text{Образец текста, выделенного цветом NavajoWhite}$
-Wheat           | $\color{Wheat}\text{Образец текста, выделенного цветом Wheat}$
-BurlyWood       | $\color{BurlyWood}\text{Образец текста, выделенного цветом BurlyWood}$
-Tan             | $\color{Tan}\text{Образец текста, выделенного цветом Tan}$
-RosyBrown       | $\color{RosyBrown}\text{Образец текста, выделенного цветом RosyBrown}$
-SandyBrown      | $\color{SandyBrown}\text{Образец текста, выделенного цветом SandyBrown}$
-Goldenrod       | $\color{Goldenrod}\text{Образец текста, выделенного цветом Goldenrod}$
-DarkGoldenrod   | $\color{DarkGoldenrod}\text{Образец текста, выделенного цветом DarkGoldenrod}$
-Peru            | $\color{Peru}\text{Образец текста, выделенного цветом Peru}$
-Chocolate       | $\color{Chocolate}\text{Образец текста, выделенного цветом Chocolate}$
-SaddleBrown     | $\color{SaddleBrown}\text{Образец текста, выделенного цветом SaddleBrown}$
-Sienna          | $\color{Sienna}\text{Образец текста, выделенного цветом Sienna}$
-Brown           | $\color{Brown}\text{Образец текста, выделенного цветом Brown}$
-Maroon          | $\color{Maroon}\text{Образец текста, выделенного цветом Maroon}$
+Палитра | Color | Цвет | Образец
+:------ |:----- |:---- |:-------
+$\color{Brown}\text{█████}$ | Brown          | Коричнево-бордовый | $\color{Brown}\text{Текст цвета Brown}$
+$\color{Maroon}\text{█████}$ | Maroon         | Коричнево-малиновый | $\color{Maroon}\text{Текст цвета Maroon}$
+$\color{SaddleBrown}\text{█████}$ | SaddleBrown    | Коричневый цвета кожанного седла для лошади | $\color{SaddleBrown}\text{Текст цвета SaddleBrown}$
+$\color{Sienna}\text{█████}$ | Sienna         | Сиена | $\color{Sienna}\text{Текст цвета Sienna}$
+$\color{Chocolate}\text{█████}$ | Chocolate      | Шоколадный | $\color{Chocolate}\text{Текст цвета Chocolate}$
+$\color{DarkGoldenrod}\text{█████}$ | DarkGoldenRod  | Темный золотарник (Темно-золотой) | $\color{DarkGoldenrod}\text{Текст цвета DarkGoldenrod}$
+$\color{Peru}\text{█████}$ | Peru           | Перу | $\color{Peru}\text{Текст цвета Peru}$
+$\color{RosyBrown}\text{█████}$ | RosyBrown      | Розово-коричневый | $\color{RosyBrown}\text{Текст цвета RosyBrown}$
+$\color{Goldenrod}\text{█████}$ | Goldenrod      | Золотисто-березовый | $\color{Goldenrod}\text{Текст цвета Goldenrod}$
+$\color{SandyBrown}\text{█████}$ | SandyBrown     | Красный песок | $\color{SandyBrown}\text{Текст цвета SandyBrown}$
+$\color{Tan}\text{█████}$ | Tan            | Цвет загара (Желто-коричневый) | $\color{Tan}\text{Текст цвета Tan}$
+$\color{BurlyWood}\text{█████}$ | BurlyWood      | Песочно-коричневый | $\color{BurlyWood}\text{Текст цвета BurlyWood}$
+$\color{Wheat}\text{█████}$ | Wheat          | Пшеничный | $\color{Wheat}\text{Текст цвета Wheat}$
+$\color{NavajoWhite}\text{█████}$ | NavajoWhite    | Белый навахо | $\color{NavajoWhite}\text{Текст цвета NavajoWhite}$
+$\color{Bisque}\text{█████}$ | Bisque         | Бисквитный | $\color{Bisque}\text{Текст цвета Bisque}$
+$\color{BlanchedAlmond}\text{█████}$ | BlanchedAlmond | Очищенный миндаль | $\color{BlanchedAlmond}\text{Текст цвета BlanchedAlmond}$
+$\color{Cornsilk}\text{█████}$ | Cornsilk       | Кукурузный волос | $\color{Cornsilk}\text{Текст цвета Cornsilk}$
 
-### Зелёные тона
+### Фиолетовые тона
 
-Цвет | Образец
-:--- |:-------
-GreenYellow       | $\color{GreenYellow}\text{Образец текста, выделенного цветом GreenYellow}$
-Chartreuse        | $\color{Chartreuse}\text{Образец текста, выделенного цветом Chartreuse}$
-LawnGreen         | $\color{LawnGreen}\text{Образец текста, выделенного цветом LawnGreen}$
-Lime              | $\color{Lime}\text{Образец текста, выделенного цветом Lime}$
-LimeGreen         | $\color{LimeGreen}\text{Образец текста, выделенного цветом LimeGreen}$
-PaleGreen         | $\color{PaleGreen}\text{Образец текста, выделенного цветом PaleGreen}$
-LightGreen        | $\color{LightGreen}\text{Образец текста, выделенного цветом LightGreen}$
-MediumSpringGreen | $\color{MediumSpringGreen}\text{Образец текста, выделенного цветом MediumSpringGreen}$
-SpringGreen       | $\color{SpringGreen}\text{Образец текста, выделенного цветом SpringGreen}$
-MediumSeaGreen    | $\color{MediumSeaGreen}\text{Образец текста, выделенного цветом MediumSeaGreen}$
-SeaGreen          | $\color{SeaGreen}\text{Образец текста, выделенного цветом SeaGreen}$
-ForestGreen       | $\color{ForestGreen}\text{Образец текста, выделенного цветом ForestGreen}$
-Green             | $\color{Green}\text{Образец текста, выделенного цветом Green}$
-DarkGreen         | $\color{DarkGreen}\text{Образец текста, выделенного цветом DarkGreen}$
-YellowGreen       | $\color{YellowGreen}\text{Образец текста, выделенного цветом YellowGreen}$
-OliveDrab         | $\color{OliveDrab}\text{Образец текста, выделенного цветом OliveDrab}$
-Olive             | $\color{Olive}\text{Образец текста, выделенного цветом Olive}$
-DarkOliveGreen    | $\color{DarkOliveGreen}\text{Образец текста, выделенного цветом DarkOliveGreen}$
-MediumAquamarine  | $\color{MediumAquamarine}\text{Образец текста, выделенного цветом MediumAquamarine}$
-DarkSeaGreen      | $\color{DarkSeaGreen}\text{Образец текста, выделенного цветом DarkSeaGreen}$
-LightSeaGreen     | $\color{LightSeaGreen}\text{Образец текста, выделенного цветом LightSeaGreen}$
-DarkCyan          | $\color{DarkCyan}\text{Образец текста, выделенного цветом DarkCyan}$
-Teal              | $\color{Teal}\text{Образец текста, выделенного цветом Teal}$
+Палитра | Color | Цвет | Образец
+:------ |:----- |:---- |:-------
+$\color{Indigo}\text{█████}$ | Indigo          | Индиго | $\color{Indigo}\text{Текст цвета Indigo}$
+$\color{Purple}\text{█████}$ | Purple          | Пурпурный | $\color{Purple}\text{Текст цвета Purple}$
+$\color{DarkMagenta}\text{█████}$ | DarkMagenta     | Темная маджента | $\color{DarkMagenta}\text{Текст цвета DarkMagenta}$
+$\color{DarkViolet}\text{█████}$ | DarkViolet      | Темно-фиолетовый | $\color{DarkViolet}\text{Текст цвета DarkViolet}$
+$\color{DarkSlateBlue}\text{█████}$ | DarkSlateBlue   | Темный аспидно-синий | $\color{DarkSlateBlue}\text{Текст цвета DarkSlateBlue}$
+$\color{BlueViolet}\text{█████}$ | BlueViolet      | Сине-лиловый | $\color{BlueViolet}\text{Текст цвета BlueViolet}$
+$\color{DarkOrchid}\text{█████}$ | DarkOrchid      | Темная орхидея | $\color{DarkOrchid}\text{Текст цвета DarkOrchid}$
+$\color{Magenta}\text{█████}$ | Magenta         | Маджента, Фуксия (Пурпурный) | $\color{Magenta}\text{Текст цвета Magenta}$
+$\color{Fuchsia}\text{█████}$ | Fuchsia         | Маджента, Фуксия (Пурпурный) | $\color{Fuchsia}\text{Текст цвета Fuchsia}$
+$\color{SlateBlue}\text{█████}$ | SlateBlue       | Аспидно-синий | $\color{SlateBlue}\text{Текст цвета SlateBlue}$
+$\color{MediumSlateBlue}\text{█████}$ | MediumSlateBlue | Умеренный аспидно-синий | $\color{MediumSlateBlue}\text{Текст цвета MediumSlateBlue}$
+$\color{MediumOrchid}\text{█████}$ | MediumOrchid    | Умеренный цвет орхидеи | $\color{MediumOrchid}\text{Текст цвета MediumOrchid}$
+$\color{MediumPurple}\text{█████}$ | MediumPurple    | Умеренный пурпурный | $\color{MediumPurple}\text{Текст цвета MediumPurple}$
+$\color{Orchid}\text{█████}$ | Orchid          | Орхидея | $\color{Orchid}\text{Текст цвета Orchid}$
+$\color{Violet}\text{█████}$ | Violet          | Розово-фиолетовый | $\color{Violet}\text{Текст цвета Violet}$
+$\color{Plum}\text{█████}$ | Plum            | Светлая слива | $\color{Plum}\text{Текст цвета Plum}$
+$\color{Thistle}\text{█████}$ | Thistle         | Чертополох | $\color{Thistle}\text{Текст цвета Thistle}$
+$\color{Lavender}\text{█████}$ | Lavender        | Лаванда (Лавандовый) | $\color{Lavender}\text{Текст цвета Lavender}$
 
 ### Синие тона
 
-Цвет | Образец
-:--- |:-------
-LightCyan | $\color{LightCyan}\text{Образец текста, выделенного цветом LightCyan}$
-PaleTurquoise | $\color{PaleTurquoise}\text{Образец текста, выделенного цветом PaleTurquoise}$
-Aquamarine | $\color{Aquamarine}\text{Образец текста, выделенного цветом Aquamarine}$
-Turquoise | $\color{Turquoise}\text{Образец текста, выделенного цветом Turquoise}$
-MediumTurquoise | $\color{MediumTurquoise}\text{Образец текста, выделенного цветом MediumTurquoise}$
-DarkTurquoise | $\color{DarkTurquoise}\text{Образец текста, выделенного цветом DarkTurquoise}$
-CadetBlue | $\color{CadetBlue}\text{Образец текста, выделенного цветом CadetBlue}$
-SteelBlue | $\color{SteelBlue}\text{Образец текста, выделенного цветом SteelBlue}$
-LightSteelBlue | $\color{LightSteelBlue}\text{Образец текста, выделенного цветом LightSteelBlue}$
-PowderBlue | $\color{PowderBlue}\text{Образец текста, выделенного цветом PowderBlue}$
-LightBlue | $\color{LightBlue}\text{Образец текста, выделенного цветом LightBlue}$
-SkyBlue | $\color{SkyBlue}\text{Образец текста, выделенного цветом SkyBlue}$
-LightSkyBlue | $\color{LightSkyBlue}\text{Образец текста, выделенного цветом LightSkyBlue}$
-DeepSkyBlue | $\color{DeepSkyBlue}\text{Образец текста, выделенного цветом DeepSkyBlue}$
-DodgerBlue | $\color{DodgerBlue}\text{Образец текста, выделенного цветом DodgerBlue}$
-CornflowerBlue | $\color{CornflowerBlue}\text{Образец текста, выделенного цветом CornflowerBlue}$
-MediumSlateBlue | $\color{MediumSlateBlue}\text{Образец текста, выделенного цветом MediumSlateBlue}$
-RoyalBlue | $\color{RoyalBlue}\text{Образец текста, выделенного цветом RoyalBlue}$
-Blue | $\color{Blue}\text{Образец текста, выделенного цветом Blue}$
-MediumBlue | $\color{MediumBlue}\text{Образец текста, выделенного цветом MediumBlue}$
-DarkBlue | $\color{DarkBlue}\text{Образец текста, выделенного цветом DarkBlue}$
-Navy | $\color{Navy}\text{Образец текста, выделенного цветом Navy}$
-MidnightBlue | $\color{MidnightBlue}\text{Образец текста, выделенного цветом MidnightBlue}$
+Палитра | Color | Цвет | Образец
+:------ |:----- |:---- |:-------
+$\color{MidnightBlue}\text{█████}$ | MidnightBlue    | Полуночный синий | $\color{MidnightBlue}\text{Текст цвета MidnightBlue}$
+$\color{Navy}\text{█████}$ | Navy            | Темно-синий (Цвет формы морских офицеров) | $\color{Navy}\text{Текст цвета Navy}$
+$\color{DarkBlue}\text{█████}$ | DarkBlue        | Темный ультрамариновый | $\color{DarkBlue}\text{Текст цвета DarkBlue}$
+$\color{MediumBlue}\text{█████}$ | MediumBlue      | Умеренный синий | $\color{MediumBlue}\text{Текст цвета MediumBlue}$
+$\color{Blue}\text{█████}$ | Blue            | Синий | $\color{Blue}\text{Текст цвета Blue}$
+$\color{RoyalBlue}\text{█████}$ | RoyalBlue       | Королевский синий | $\color{RoyalBlue}\text{Текст цвета RoyalBlue}$
+$\color{SteelBlue}\text{█████}$ | SteelBlue       | Синяя сталь | $\color{SteelBlue}\text{Текст цвета SteelBlue}$
+$\color{DodgerBlue}\text{█████}$ | DodgerBlue      | Защитно-синий | $\color{DodgerBlue}\text{Текст цвета DodgerBlue}$
+$\color{DeepSkyBlue}\text{█████}$ | DeepSkyBlue     | Голубой (Морозное небо) | $\color{DeepSkyBlue}\text{Текст цвета DeepSkyBlue}$
+$\color{CornflowerBlue}\text{█████}$ | CornflowerBlue  | Васильковый | $\color{CornflowerBlue}\text{Текст цвета CornflowerBlue}$
+$\color{SkyBlue}\text{█████}$ | SkyBlue         | Городское небо (Пасмурно-небесный) | $\color{SkyBlue}\text{Текст цвета SkyBlue}$
+$\color{LightSkyBlue}\text{█████}$ | LightSkyBlue    | Светлый небесно-голубой | $\color{LightSkyBlue}\text{Текст цвета LightSkyBlue}$
+$\color{LightSteelBlue}\text{█████}$ | LightSteelBlue  | Светло-стальной синий | $\color{LightSteelBlue}\text{Текст цвета LightSteelBlue}$
+$\color{LightBlue}\text{█████}$ | LightBlue       | Светло-голубой | $\color{LightBlue}\text{Текст цвета LightBlue}$
+$\color{PowderBlue}\text{█████}$ | PowderBlue      | Пыльный голубой | $\color{PowderBlue}\text{Текст цвета PowderBlue}$
+
+### Циановые тона
+
+Палитра | Color | Цвет | Образец
+:------ |:----- |:---- |:-------
+$\color{Teal}\text{█████}$ | Teal            | Цвет окраски птицы чирок (Сине-зеленый) | $\color{Teal}\text{Текст цвета Teal}$
+$\color{DarkCyan}\text{█████}$ | DarkCyan        | Темный циан | $\color{DarkCyan}\text{Текст цвета DarkCyan}$
+$\color{LightSeaGreen}\text{█████}$ | LightSeaGreen   | Светлое зеленое море | $\color{LightSeaGreen}\text{Текст цвета LightSeaGreen}$
+$\color{CadetBlue}\text{█████}$ | CadetBlue       | Кадетский голубой | $\color{CadetBlue}\text{Текст цвета CadetBlue}$
+$\color{DarkTurquoise}\text{█████}$ | DarkTurquoise   | Темно-бирюзовый | $\color{DarkTurquoise}\text{Текст цвета DarkTurquoise}$
+$\color{MediumTurquoise}\text{█████}$ | MediumTurquoise | Умеренно-бирюзовый | $\color{MediumTurquoise}\text{Текст цвета MediumTurquoise}$
+$\color{Turquoise}\text{█████}$ | Turquoise       | Светло-бирюзовый | $\color{Turquoise}\text{Текст цвета Turquoise}$
+$\color{Cyan}\text{█████}$ | Cyan            | Циан, Цвет морской волны | $\color{Cyan}\text{Текст цвета Cyan}$
+$\color{Aqua}\text{█████}$ | Aqua            | Циан, Цвет морской волны | $\color{Aqua}\text{Текст цвета Aqua}$
+$\color{Aquamarine}\text{█████}$ | Aquamarine      | Аквамариновый | $\color{Aquamarine}\text{Текст цвета Aquamarine}$
+$\color{PaleTurquoise}\text{█████}$ | PaleTurquoise   | Бледно-синий | $\color{PaleTurquoise}\text{Текст цвета PaleTurquoise}$
+$\color{Cornflower}\text{█████}$ | Cornflower      | Васильковый Крайола | $\color{Cornflower}\text{Текст цвета Cornflower}$
+$\color{LightCyan}\text{█████}$ | LightCyan       | Светлый циан | $\color{LightCyan}\text{Текст цвета LightCyan}$
+
+### Зелёные тона
+
+Палитра | Color | Цвет | Образец
+:------ |:----- |:---- |:-------
+$\color{DarkGreen}\text{█████}$ | DarkGreen         | Травяной (Очень темный лимонный зеленый) | $\color{DarkGreen}\text{Текст цвета DarkGreen}$
+$\color{Green}\text{█████}$ | Green             | Зеленый | $\color{Green}\text{Текст цвета Green}$
+$\color{DarkOliveGreen}\text{█████}$ | DarkOliveGreen    | Темный оливково-зеленый | $\color{DarkOliveGreen}\text{Текст цвета DarkOliveGreen}$
+$\color{ForestGreen}\text{█████}$ | ForestGreen       | Лесной зеленый | $\color{ForestGreen}\text{Текст цвета ForestGreen}$
+$\color{SeaGreen}\text{█████}$ | SeaGreen          | Зеленое море | $\color{SeaGreen}\text{Текст цвета SeaGreen}$
+$\color{Olive}\text{█████}$ | Olive             | Оливковый | $\color{Olive}\text{Текст цвета Olive}$
+$\color{OliveDrab}\text{█████}$ | OliveDrab         | Нежно-оливковый | $\color{OliveDrab}\text{Текст цвета OliveDrab}$
+$\color{MediumSeaGreen}\text{█████}$ | MediumSeaGreen    | Умеренно-зеленое море | $\color{MediumSeaGreen}\text{Текст цвета MediumSeaGreen}$
+$\color{LimeGreen}\text{█████}$ | LimeGreen         | Лаймово-зеленый | $\color{LimeGreen}\text{Текст цвета LimeGreen}$
+$\color{Lime}\text{█████}$ | Lime              | Лайм | $\color{Lime}\text{Текст цвета Lime}$
+$\color{SpringGreen}\text{█████}$ | SpringGreen       | Весенне-зеленый (Зеленая весна) | $\color{SpringGreen}\text{Текст цвета SpringGreen}$
+$\color{MediumSpringGreen}\text{█████}$ | MediumSpringGreen | Умеренный весенний зеленый | $\color{MediumSpringGreen}\text{Текст цвета MediumSpringGreen}$
+$\color{DarkSeaGreen}\text{█████}$ | DarkSeaGreen      | Темное зеленое море | $\color{DarkSeaGreen}\text{Текст цвета DarkSeaGreen}$
+$\color{MediumAquamarine}\text{█████}$ | MediumAquamarine  | Умеренный аквамариновый | $\color{MediumAquamarine}\text{Текст цвета MediumAquamarine}$
+$\color{YellowGreen}\text{█████}$ | YellowGreen       | Желто-зеленый | $\color{YellowGreen}\text{Текст цвета YellowGreen}$
+$\color{LawnGreen}\text{█████}$ | LawnGreen         | Зеленая лужайка | $\color{LawnGreen}\text{Текст цвета LawnGreen}$
+$\color{Chartreuse}\text{█████}$ | Chartreuse        | Шартрез, Ядовито-зеленый | $\color{Chartreuse}\text{Текст цвета Chartreuse}$
+$\color{LightGreen}\text{█████}$ | LightGreen        | Светло-зеленый | $\color{LightGreen}\text{Текст цвета LightGreen}$
+$\color{GreenYellow}\text{█████}$ | GreenYellow       | Зелено-желтый | $\color{GreenYellow}\text{Текст цвета GreenYellow}$
+$\color{PaleGreen}\text{█████}$ | PaleGreen         | Бледный зеленый | $\color{PaleGreen}\text{Текст цвета PaleGreen}$
 
 ### Белые тона
 
-Цвет | Образец
-:--- |:-------
-White | $\color{White}\text{Образец текста, выделенного цветом White}$
-Snow | $\color{Snow}\text{Образец текста, выделенного цветом Snow}$
-Honeydew | $\color{Honeydew}\text{Образец текста, выделенного цветом Honeydew}$
-MintCream | $\color{MintCream}\text{Образец текста, выделенного цветом MintCream}$
-Azure | $\color{Azure}\text{Образец текста, выделенного цветом Azure}$
-AliceBlue | $\color{AliceBlue}\text{Образец текста, выделенного цветом AliceBlue}$
-GhostWhite | $\color{GhostWhite}\text{Образец текста, выделенного цветом GhostWhite}$
-WhiteSmoke | $\color{WhiteSmoke}\text{Образец текста, выделенного цветом WhiteSmoke}$
-Seashell | $\color{Seashell}\text{Образец текста, выделенного цветом Seashell}$
-Beige | $\color{Beige}\text{Образец текста, выделенного цветом Beige}$
-OldLace | $\color{OldLace}\text{Образец текста, выделенного цветом OldLace}$
-FloralWhite | $\color{FloralWhite}\text{Образец текста, выделенного цветом FloralWhite}$
-Ivory | $\color{Ivory}\text{Образец текста, выделенного цветом Ivory}$
-AntiqueWhite | $\color{AntiqueWhite}\text{Образец текста, выделенного цветом AntiqueWhite}$
-Linen | $\color{Linen}\text{Образец текста, выделенного цветом Linen}$
-LavenderBlush | $\color{LavenderBlush}\text{Образец текста, выделенного цветом LavenderBlush}$
-MistyRose | $\color{MistyRose}\text{Образец текста, выделенного цветом MistyRose}$
+Палитра | Color | Цвет | Образец
+:------ |:----- |:---- |:-------
+$\color{MistyRose}\text{█████}$ | MistyRose     | Тускло-розовый | $\color{MistyRose}\text{Текст цвета MistyRose}$
+$\color{AntiqueWhite}\text{█████}$ | AntiqueWhite  | Белый антик | $\color{AntiqueWhite}\text{Текст цвета AntiqueWhite}$
+$\color{Linen}\text{█████}$ | Linen         | Льняной | $\color{Linen}\text{Текст цвета Linen}$
+$\color{Beige}\text{█████}$ | Beige         | Бежевый | $\color{Beige}\text{Текст цвета Beige}$
+$\color{WhiteSmoke}\text{█████}$ | WhiteSmoke    | Дымчато-белый | $\color{WhiteSmoke}\text{Текст цвета WhiteSmoke}$
+$\color{LavenderBlush}\text{█████}$ | LavenderBlush | Розово-лавандовый | $\color{LavenderBlush}\text{Текст цвета LavenderBlush}$
+$\color{OldLace}\text{█████}$ | OldLace       | Старое кружево | $\color{OldLace}\text{Текст цвета OldLace}$
+$\color{AliceBlue}\text{█████}$ | AliceBlue     | Голубая Элис | $\color{AliceBlue}\text{Текст цвета AliceBlue}$
+$\color{Seashell}\text{█████}$ | Seashell      | Цвет морской раковины (Морская пена) | $\color{Seashell}\text{Текст цвета Seashell}$
+$\color{GhostWhite}\text{█████}$ | GhostWhite    | Призрачно-белый | $\color{GhostWhite}\text{Текст цвета GhostWhite}$
+$\color{Honeydew}\text{█████}$ | Honeydew      | Медовая роса | $\color{Honeydew}\text{Текст цвета Honeydew}$
+$\color{FloralWhite}\text{█████}$ | FloralWhite   | Цветочный белый | $\color{FloralWhite}\text{Текст цвета FloralWhite}$
+$\color{Azure}\text{█████}$ | Azure         | Небесная лазурь | $\color{Azure}\text{Текст цвета Azure}$
+$\color{MintCream}\text{█████}$ | MintCream     | Мятно-кремовый | $\color{MintCream}\text{Текст цвета MintCream}$
+$\color{Snow}\text{█████}$ | Snow          | Белоснежный | $\color{Snow}\text{Текст цвета Snow}$
+$\color{Ivory}\text{█████}$ | Ivory         | Слоновая кость | $\color{Ivory}\text{Текст цвета Ivory}$
+$\color{White}\text{█████}$ | White         | Белый | $\color{White}\text{Текст цвета White}$
 
 ### Серые тона
 
-Цвет | Образец
-:--- |:-------
-Gainsboro | $\color{Gainsboro}\text{Образец текста, выделенного цветом Gainsboro}$
-LightGrey | $\color{LightGrey}\text{Образец текста, выделенного цветом LightGrey}$
-Silver | $\color{Silver}\text{Образец текста, выделенного цветом Silver}$
-DarkGray | $\color{DarkGray}\text{Образец текста, выделенного цветом DarkGray}$
-Gray | $\color{Gray}\text{Образец текста, выделенного цветом Gray}$
-DimGray | $\color{DimGray}\text{Образец текста, выделенного цветом DimGray}$
-LightSlateGray | $\color{LightSlateGray}\text{Образец текста, выделенного цветом LightSlateGray}$
-SlateGray | $\color{SlateGray}\text{Образец текста, выделенного цветом SlateGray}$
-DarkSlateGray | $\color{DarkSlateGray}\text{Образец текста, выделенного цветом DarkSlateGray}$
-Black | $\color{Black}\text{Образец текста, выделенного цветом Black}$
-
-### Основные тона
-
-Цвет | Образец
-:--- |:-------
-Black | $\color{Black}\text{Образец текста, выделенного цветом Black}$
-Gray | $\color{Gray}\text{Образец текста, выделенного цветом Gray}$
-Silver | $\color{Silver}\text{Образец текста, выделенного цветом Silver}$
-White | $\color{White}\text{Образец текста, выделенного цветом White}$
-Fuchsia | $\color{Fuchsia}\text{Образец текста, выделенного цветом Fuchsia}$
-Purple | $\color{Purple}\text{Образец текста, выделенного цветом Purple}$
-Red | $\color{Red}\text{Образец текста, выделенного цветом Red}$
-Maroon | $\color{Maroon}\text{Образец текста, выделенного цветом Maroon}$
-Yellow | $\color{Yellow}\text{Образец текста, выделенного цветом Yellow}$
-Olive | $\color{Olive}\text{Образец текста, выделенного цветом Olive}$
-Lime | $\color{Lime}\text{Образец текста, выделенного цветом Lime}$
-Green | $\color{Green}\text{Образец текста, выделенного цветом Green}$
-Aqua | $\color{Aqua}\text{Образец текста, выделенного цветом Aqua}$
-Teal | $\color{Teal}\text{Образец текста, выделенного цветом Teal}$
-Blue | $\color{Blue}\text{Образец текста, выделенного цветом Blue}$
-Navy | $\color{Navy}\text{Образец текста, выделенного цветом Navy}$
+Палитра | Color | Цвет | Образец
+:------ |:----- |:---- |:-------
+$\color{Black}\text{█████}$ | Black          | Черный | $\color{Black}\text{Текст цвета Black}$
+$\color{DarkSlateGray}\text{█████}$ | DarkSlateGray  | Аспидно-серый | $\color{DarkSlateGray}\text{Текст цвета DarkSlateGray}$
+$\color{DimGray}\text{█████}$ | DimGray        | Тусклый серый | $\color{DimGray}\text{Текст цвета DimGray}$
+$\color{SlateGray}\text{█████}$ | SlateGray      | Серый шифер, аспидно-серый | $\color{SlateGray}\text{Текст цвета SlateGray}$
+$\color{Gray}\text{█████}$ | Gray           | Серый | $\color{Gray}\text{Текст цвета Gray}$
+$\color{LightSlateGray}\text{█████}$ | LightSlateGray | Светлый аспидно-серый | $\color{LightSlateGray}\text{Текст цвета LightSlateGray}$
+$\color{DarkGray}\text{█████}$ | DarkGray       | Темно-серый | $\color{DarkGray}\text{Текст цвета DarkGray}$
+$\color{Silver}\text{█████}$ | Silver         | Серебряный | $\color{Silver}\text{Текст цвета Silver}$
+$\color{LightGray}\text{█████}$ | LightGray      | Светло-серый | $\color{LightGray}\text{Текст цвета LightGray}$
+$\color{Gainsboro}\text{█████}$ | Gainsboro      | Гейнсборо | $\color{Gainsboro}\text{Текст цвета Gainsboro}$
 
 _Источники:_  
 
@@ -226,429 +240,429 @@ _Источники:_
 
 ## Сортировка по цветовой гамме (первый способ)
 
-Цвет | Образец
-:--- |:-------
-lightslategray | $\color{lightslategray}\text{Образец текста, выделенного цветом lightslategray}$
-slategray | $\color{slategray}\text{Образец текста, выделенного цветом slategray}$
-darkslategray | $\color{darkslategray}\text{Образец текста, выделенного цветом darkslategray}$
-dimgray | $\color{dimgray}\text{Образец текста, выделенного цветом dimgray}$
-gray | $\color{gray}\text{Образец текста, выделенного цветом gray}$
-darkgray | $\color{darkgray}\text{Образец текста, выделенного цветом darkgray}$
-silver | $\color{silver}\text{Образец текста, выделенного цветом silver}$
-lightgrey | $\color{lightgrey}\text{Образец текста, выделенного цветом lightgrey}$
-gainsboro | $\color{gainsboro}\text{Образец текста, выделенного цветом gainsboro}$
-whitesmoke | $\color{whitesmoke}\text{Образец текста, выделенного цветом whitesmoke}$
-ghostwhite | $\color{ghostwhite}\text{Образец текста, выделенного цветом ghostwhite}$
-snow | $\color{snow}\text{Образец текста, выделенного цветом snow}$
-white | $\color{white}\text{Образец текста, выделенного цветом white}$
-floralwhite | $\color{floralwhite}\text{Образец текста, выделенного цветом floralwhite}$
-linen | $\color{linen}\text{Образец текста, выделенного цветом linen}$
-antiquewhite | $\color{antiquewhite}\text{Образец текста, выделенного цветом antiquewhite}$
-cornsilk | $\color{cornsilk}\text{Образец текста, выделенного цветом cornsilk}$
-papayawhip | $\color{papayawhip}\text{Образец текста, выделенного цветом papayawhip}$
-blanchedalmond | $\color{blanchedalmond}\text{Образец текста, выделенного цветом blanchedalmond}$
-bisque | $\color{bisque}\text{Образец текста, выделенного цветом bisque}$
-peachpuff | $\color{peachpuff}\text{Образец текста, выделенного цветом peachpuff}$
-navajowhite | $\color{navajowhite}\text{Образец текста, выделенного цветом navajowhite}$
-moccasin | $\color{moccasin}\text{Образец текста, выделенного цветом moccasin}$
-wheat | $\color{wheat}\text{Образец текста, выделенного цветом wheat}$
-burlywood | $\color{burlywood}\text{Образец текста, выделенного цветом burlywood}$
-tan | $\color{tan}\text{Образец текста, выделенного цветом tan}$
-peru | $\color{peru}\text{Образец текста, выделенного цветом peru}$
-darkgoldenrod | $\color{darkgoldenrod}\text{Образец текста, выделенного цветом darkgoldenrod}$
-goldenrod | $\color{goldenrod}\text{Образец текста, выделенного цветом goldenrod}$
-gold | $\color{gold}\text{Образец текста, выделенного цветом gold}$
-yellow | $\color{yellow}\text{Образец текста, выделенного цветом yellow}$
-lightyellow | $\color{lightyellow}\text{Образец текста, выделенного цветом lightyellow}$
-ivory | $\color{ivory}\text{Образец текста, выделенного цветом ivory}$
-lemonchiffon | $\color{lemonchiffon}\text{Образец текста, выделенного цветом lemonchiffon}$
-lightgoldenrodyellow | $\color{lightgoldenrodyellow}\text{Образец текста, выделенного цветом lightgoldenrodyellow}$
-beige | $\color{beige}\text{Образец текста, выделенного цветом beige}$
-palegoldenrod | $\color{palegoldenrod}\text{Образец текста, выделенного цветом palegoldenrod}$
-khaki | $\color{khaki}\text{Образец текста, выделенного цветом khaki}$
-darkkhaki | $\color{darkkhaki}\text{Образец текста, выделенного цветом darkkhaki}$
-olive | $\color{olive}\text{Образец текста, выделенного цветом olive}$
-darkolivegreen | $\color{darkolivegreen}\text{Образец текста, выделенного цветом darkolivegreen}$
-olivedrab | $\color{olivedrab}\text{Образец текста, выделенного цветом olivedrab}$
-yellowgreen | $\color{yellowgreen}\text{Образец текста, выделенного цветом yellowgreen}$
-greenyellow | $\color{greenyellow}\text{Образец текста, выделенного цветом greenyellow}$
-chartreuse | $\color{chartreuse}\text{Образец текста, выделенного цветом chartreuse}$
-lawngreen | $\color{lawngreen}\text{Образец текста, выделенного цветом lawngreen}$
-lime | $\color{lime}\text{Образец текста, выделенного цветом lime}$
-limegreen | $\color{limegreen}\text{Образец текста, выделенного цветом limegreen}$
-lightgreen | $\color{lightgreen}\text{Образец текста, выделенного цветом lightgreen}$
-honeydew | $\color{honeydew}\text{Образец текста, выделенного цветом honeydew}$
-palegreen | $\color{palegreen}\text{Образец текста, выделенного цветом palegreen}$
-darkseagreen | $\color{darkseagreen}\text{Образец текста, выделенного цветом darkseagreen}$
-forestgreen | $\color{forestgreen}\text{Образец текста, выделенного цветом forestgreen}$
-darkgreen | $\color{darkgreen}\text{Образец текста, выделенного цветом darkgreen}$
-green | $\color{green}\text{Образец текста, выделенного цветом green}$
-seagreen | $\color{seagreen}\text{Образец текста, выделенного цветом seagreen}$
-mediumseagreen | $\color{mediumseagreen}\text{Образец текста, выделенного цветом mediumseagreen}$
-springgreen | $\color{springgreen}\text{Образец текста, выделенного цветом springgreen}$
-mediumspringgreen | $\color{mediumspringgreen}\text{Образец текста, выделенного цветом mediumspringgreen}$
-aquamarine | $\color{aquamarine}\text{Образец текста, выделенного цветом aquamarine}$
-mediumaquamarine | $\color{mediumaquamarine}\text{Образец текста, выделенного цветом mediumaquamarine}$
-cadetblue | $\color{cadetblue}\text{Образец текста, выделенного цветом cadetblue}$
-darkcyan | $\color{darkcyan}\text{Образец текста, выделенного цветом darkcyan}$
-teal | $\color{teal}\text{Образец текста, выделенного цветом teal}$
-lightseagreen | $\color{lightseagreen}\text{Образец текста, выделенного цветом lightseagreen}$
-turquoise | $\color{turquoise}\text{Образец текста, выделенного цветом turquoise}$
-mediumturquoise | $\color{mediumturquoise}\text{Образец текста, выделенного цветом mediumturquoise}$
-darkturquoise | $\color{darkturquoise}\text{Образец текста, выделенного цветом darkturquoise}$
-aqua | $\color{aqua}\text{Образец текста, выделенного цветом aqua}$
-cyan | $\color{cyan}\text{Образец текста, выделенного цветом cyan}$
-deepskyblue | $\color{deepskyblue}\text{Образец текста, выделенного цветом deepskyblue}$
-dodgerblue | $\color{dodgerblue}\text{Образец текста, выделенного цветом dodgerblue}$
-steelblue | $\color{steelblue}\text{Образец текста, выделенного цветом steelblue}$
-skyblue | $\color{skyblue}\text{Образец текста, выделенного цветом skyblue}$
-lightskyblue | $\color{lightskyblue}\text{Образец текста, выделенного цветом lightskyblue}$
-lightblue | $\color{lightblue}\text{Образец текста, выделенного цветом lightblue}$
-powderblue | $\color{powderblue}\text{Образец текста, выделенного цветом powderblue}$
-paleturquoise | $\color{paleturquoise}\text{Образец текста, выделенного цветом paleturquoise}$
-lightcyan | $\color{lightcyan}\text{Образец текста, выделенного цветом lightcyan}$
-azure | $\color{azure}\text{Образец текста, выделенного цветом azure}$
-mintcream | $\color{mintcream}\text{Образец текста, выделенного цветом mintcream}$
-aliceblue | $\color{aliceblue}\text{Образец текста, выделенного цветом aliceblue}$
-cornflower | $\color{cornflower}\text{Образец текста, выделенного цветом cornflower}$
-lightsteelblue | $\color{lightsteelblue}\text{Образец текста, выделенного цветом lightsteelblue}$
-royalblue | $\color{royalblue}\text{Образец текста, выделенного цветом royalblue}$
-blue | $\color{blue}\text{Образец текста, выделенного цветом blue}$
-mediumblue | $\color{mediumblue}\text{Образец текста, выделенного цветом mediumblue}$
-midnightblue | $\color{midnightblue}\text{Образец текста, выделенного цветом midnightblue}$
-navy | $\color{navy}\text{Образец текста, выделенного цветом navy}$
-darkblue | $\color{darkblue}\text{Образец текста, выделенного цветом darkblue}$
-darkslateblue | $\color{darkslateblue}\text{Образец текста, выделенного цветом darkslateblue}$
-slateblue | $\color{slateblue}\text{Образец текста, выделенного цветом slateblue}$
-mediumslateblue | $\color{mediumslateblue}\text{Образец текста, выделенного цветом mediumslateblue}$
-mediumpurple | $\color{mediumpurple}\text{Образец текста, выделенного цветом mediumpurple}$
-lavender | $\color{lavender}\text{Образец текста, выделенного цветом lavender}$
-lavenderblush | $\color{lavenderblush}\text{Образец текста, выделенного цветом lavenderblush}$
-thistle | $\color{thistle}\text{Образец текста, выделенного цветом thistle}$
-plum | $\color{plum}\text{Образец текста, выделенного цветом plum}$
-violet | $\color{violet}\text{Образец текста, выделенного цветом violet}$
-orchid | $\color{orchid}\text{Образец текста, выделенного цветом orchid}$
-mediumorchid | $\color{mediumorchid}\text{Образец текста, выделенного цветом mediumorchid}$
-blueviolet | $\color{blueviolet}\text{Образец текста, выделенного цветом blueviolet}$
-darkviolet | $\color{darkviolet}\text{Образец текста, выделенного цветом darkviolet}$
-purple | $\color{purple}\text{Образец текста, выделенного цветом purple}$
-indigo | $\color{indigo}\text{Образец текста, выделенного цветом indigo}$
-darkmagenta | $\color{darkmagenta}\text{Образец текста, выделенного цветом darkmagenta}$
-darkorchid | $\color{darkorchid}\text{Образец текста, выделенного цветом darkorchid}$
-fuchsia | $\color{fuchsia}\text{Образец текста, выделенного цветом fuchsia}$
-magenta | $\color{magenta}\text{Образец текста, выделенного цветом magenta}$
-mediumvioletred | $\color{mediumvioletred}\text{Образец текста, выделенного цветом mediumvioletred}$
-deeppink | $\color{deeppink}\text{Образец текста, выделенного цветом deeppink}$
-hotpink | $\color{hotpink}\text{Образец текста, выделенного цветом hotpink}$
-pink | $\color{pink}\text{Образец текста, выделенного цветом pink}$
-lightpink | $\color{lightpink}\text{Образец текста, выделенного цветом lightpink}$
-mistyrose | $\color{mistyrose}\text{Образец текста, выделенного цветом mistyrose}$
-oldlace | $\color{oldlace}\text{Образец текста, выделенного цветом oldlace}$
-seashell | $\color{seashell}\text{Образец текста, выделенного цветом seashell}$
-palevioletred | $\color{palevioletred}\text{Образец текста, выделенного цветом palevioletred}$
-rosybrown | $\color{rosybrown}\text{Образец текста, выделенного цветом rosybrown}$
-sandybrown | $\color{sandybrown}\text{Образец текста, выделенного цветом sandybrown}$
-orange | $\color{orange}\text{Образец текста, выделенного цветом orange}$
-darkorange | $\color{darkorange}\text{Образец текста, выделенного цветом darkorange}$
-chocolate | $\color{chocolate}\text{Образец текста, выделенного цветом chocolate}$
-sienna | $\color{sienna}\text{Образец текста, выделенного цветом sienna}$
-saddlebrown | $\color{saddlebrown}\text{Образец текста, выделенного цветом saddlebrown}$
-maroon | $\color{maroon}\text{Образец текста, выделенного цветом maroon}$
-darkred | $\color{darkred}\text{Образец текста, выделенного цветом darkred}$
-brown | $\color{brown}\text{Образец текста, выделенного цветом brown}$
-firebrick | $\color{firebrick}\text{Образец текста, выделенного цветом firebrick}$
-crimson | $\color{crimson}\text{Образец текста, выделенного цветом crimson}$
-indianred | $\color{indianred}\text{Образец текста, выделенного цветом indianred}$
-darksalmon | $\color{darksalmon}\text{Образец текста, выделенного цветом darksalmon}$
-lightcoral | $\color{lightcoral}\text{Образец текста, выделенного цветом lightcoral}$
-salmon | $\color{salmon}\text{Образец текста, выделенного цветом salmon}$
-lightsalmon | $\color{lightsalmon}\text{Образец текста, выделенного цветом lightsalmon}$
-coral | $\color{coral}\text{Образец текста, выделенного цветом coral}$
-tomato | $\color{tomato}\text{Образец текста, выделенного цветом tomato}$
-orangered | $\color{orangered}\text{Образец текста, выделенного цветом orangered}$
-red | $\color{red}\text{Образец текста, выделенного цветом red}$
+Палитра | Color | Цвет | Образец
+:------ |:----- |:---- |:-------
+$\color{LightSlateGray}\text{█████}$ | LightSlateGray       | Светлый аспидно-серый | $\color{LightSlateGray}\text{Текст цвета LightSlateGray}$
+$\color{SlateGray}\text{█████}$ | SlateGray            | Серый шифер, аспидно-серый | $\color{SlateGray}\text{Текст цвета SlateGray}$
+$\color{DarkSlateGray}\text{█████}$ | DarkSlateGray        | Аспидно-серый | $\color{DarkSlateGray}\text{Текст цвета DarkSlateGray}$
+$\color{DimGray}\text{█████}$ | DimGray              | Тусклый серый | $\color{DimGray}\text{Текст цвета DimGray}$
+$\color{Gray}\text{█████}$ | Gray                 | Серый | $\color{Gray}\text{Текст цвета Gray}$
+$\color{DarkGray}\text{█████}$ | DarkGray             | Темно-серый | $\color{DarkGray}\text{Текст цвета DarkGray}$
+$\color{Silver}\text{█████}$ | Silver               | Серебряный | $\color{Silver}\text{Текст цвета Silver}$
+$\color{LightGray}\text{█████}$ | LightGray            | Светло-серый | $\color{LightGray}\text{Текст цвета LightGray}$
+$\color{Gainsboro}\text{█████}$ | Gainsboro            | Гейнсборо | $\color{Gainsboro}\text{Текст цвета Gainsboro}$
+$\color{WhiteSmoke}\text{█████}$ | WhiteSmoke           | Дымчато-белый | $\color{WhiteSmoke}\text{Текст цвета WhiteSmoke}$
+$\color{GhostWhite}\text{█████}$ | GhostWhite           | Призрачно-белый | $\color{GhostWhite}\text{Текст цвета GhostWhite}$
+$\color{Snow}\text{█████}$ | Snow                 | Белоснежный | $\color{Snow}\text{Текст цвета Snow}$
+$\color{White}\text{█████}$ | White                | Белый | $\color{White}\text{Текст цвета White}$
+$\color{FloralWhite}\text{█████}$ | FloralWhite          | Цветочный белый | $\color{FloralWhite}\text{Текст цвета FloralWhite}$
+$\color{Linen}\text{█████}$ | Linen                | Льняной | $\color{Linen}\text{Текст цвета Linen}$
+$\color{AntiqueWhite}\text{█████}$ | AntiqueWhite         | Белый антик | $\color{AntiqueWhite}\text{Текст цвета AntiqueWhite}$
+$\color{Cornsilk}\text{█████}$ | Cornsilk             | Кукурузный волос | $\color{Cornsilk}\text{Текст цвета Cornsilk}$
+$\color{PapayaWhip}\text{█████}$ | PapayaWhip           | Побег папайи | $\color{PapayaWhip}\text{Текст цвета PapayaWhip}$
+$\color{BlanchedAlmond}\text{█████}$ | BlanchedAlmond       | Очищенный миндаль | $\color{BlanchedAlmond}\text{Текст цвета BlanchedAlmond}$
+$\color{Bisque}\text{█████}$ | Bisque               | Бисквитный | $\color{Bisque}\text{Текст цвета Bisque}$
+$\color{PeachPuff}\text{█████}$ | PeachPuff            | Темно-персиковый | $\color{PeachPuff}\text{Текст цвета PeachPuff}$
+$\color{NavajoWhite}\text{█████}$ | NavajoWhite          | Белый навахо | $\color{NavajoWhite}\text{Текст цвета NavajoWhite}$
+$\color{Moccasin}\text{█████}$ | Moccasin             | Мокасиновый | $\color{Moccasin}\text{Текст цвета Moccasin}$
+$\color{Wheat}\text{█████}$ | Wheat                | Пшеничный | $\color{Wheat}\text{Текст цвета Wheat}$
+$\color{BurlyWood}\text{█████}$ | BurlyWood            | Песочно-коричневый | $\color{BurlyWood}\text{Текст цвета BurlyWood}$
+$\color{Tan}\text{█████}$ | Tan                  | Цвет загара (Желто-коричневый) | $\color{Tan}\text{Текст цвета Tan}$
+$\color{Peru}\text{█████}$ | Peru                 | Перу | $\color{Peru}\text{Текст цвета Peru}$
+$\color{DarkGoldenrod}\text{█████}$ | DarkGoldenRod        | Темный золотарник (Темно-золотой) | $\color{DarkGoldenrod}\text{Текст цвета DarkGoldenrod}$
+$\color{Goldenrod}\text{█████}$ | Goldenrod            | Золотисто-березовый | $\color{Goldenrod}\text{Текст цвета Goldenrod}$
+$\color{Gold}\text{█████}$ | Gold                 | Золотой (Золотистый) | $\color{Gold}\text{Текст цвета Gold}$
+$\color{Yellow}\text{█████}$ | Yellow               | Желтый | $\color{Yellow}\text{Текст цвета Yellow}$
+$\color{LightYellow}\text{█████}$ | LightYellow          | Светло-желтый | $\color{LightYellow}\text{Текст цвета LightYellow}$
+$\color{Ivory}\text{█████}$ | Ivory                | Слоновая кость | $\color{Ivory}\text{Текст цвета Ivory}$
+$\color{LemonChiffon}\text{█████}$ | LemonChiffon         | Лимонно-кремовый | $\color{LemonChiffon}\text{Текст цвета LemonChiffon}$
+$\color{LightGoldenrodYellow}\text{█████}$ | LightGoldenrodYellow | Светло-желтый золотистый | $\color{LightGoldenrodYellow}\text{Текст цвета LightGoldenrodYellow}$
+$\color{Beige}\text{█████}$ | Beige                | Бежевый | $\color{Beige}\text{Текст цвета Beige}$
+$\color{PaleGoldenrod}\text{█████}$ | PaleGoldenrod        | Бледно-золотистый | $\color{PaleGoldenrod}\text{Текст цвета PaleGoldenrod}$
+$\color{Khaki}\text{█████}$ | Khaki                | Светлый хаки | $\color{Khaki}\text{Текст цвета Khaki}$
+$\color{DarkKhaki}\text{█████}$ | DarkKhaki            | Темный хаки | $\color{DarkKhaki}\text{Текст цвета DarkKhaki}$
+$\color{Olive}\text{█████}$ | Olive                | Оливковый | $\color{Olive}\text{Текст цвета Olive}$
+$\color{DarkOliveGreen}\text{█████}$ | DarkOliveGreen       | Темный оливково-зеленый | $\color{DarkOliveGreen}\text{Текст цвета DarkOliveGreen}$
+$\color{OliveDrab}\text{█████}$ | OliveDrab            | Нежно-оливковый | $\color{OliveDrab}\text{Текст цвета OliveDrab}$
+$\color{YellowGreen}\text{█████}$ | YellowGreen          | Желто-зеленый | $\color{YellowGreen}\text{Текст цвета YellowGreen}$
+$\color{GreenYellow}\text{█████}$ | GreenYellow          | Зелено-желтый | $\color{GreenYellow}\text{Текст цвета GreenYellow}$
+$\color{Chartreuse}\text{█████}$ | Chartreuse           | Шартрез, Ядовито-зеленый | $\color{Chartreuse}\text{Текст цвета Chartreuse}$
+$\color{LawnGreen}\text{█████}$ | LawnGreen            | Зеленая лужайка | $\color{LawnGreen}\text{Текст цвета LawnGreen}$
+$\color{Lime}\text{█████}$ | Lime                 | Лайм | $\color{Lime}\text{Текст цвета Lime}$
+$\color{LimeGreen}\text{█████}$ | LimeGreen            | Лаймово-зеленый | $\color{LimeGreen}\text{Текст цвета LimeGreen}$
+$\color{LightGreen}\text{█████}$ | LightGreen           | Светло-зеленый | $\color{LightGreen}\text{Текст цвета LightGreen}$
+$\color{Honeydew}\text{█████}$ | Honeydew             | Медовая роса | $\color{Honeydew}\text{Текст цвета Honeydew}$
+$\color{PaleGreen}\text{█████}$ | PaleGreen            | Бледный зеленый | $\color{PaleGreen}\text{Текст цвета PaleGreen}$
+$\color{DarkSeaGreen}\text{█████}$ | DarkSeaGreen         | Темное зеленое море | $\color{DarkSeaGreen}\text{Текст цвета DarkSeaGreen}$
+$\color{ForestGreen}\text{█████}$ | ForestGreen          | Лесной зеленый | $\color{ForestGreen}\text{Текст цвета ForestGreen}$
+$\color{DarkGreen}\text{█████}$ | DarkGreen            | Травяной (Очень темный лимонный зеленый) | $\color{DarkGreen}\text{Текст цвета DarkGreen}$
+$\color{Green}\text{█████}$ | Green                | Зеленый | $\color{Green}\text{Текст цвета Green}$
+$\color{SeaGreen}\text{█████}$ | SeaGreen             | Зеленое море | $\color{SeaGreen}\text{Текст цвета SeaGreen}$
+$\color{MediumSeaGreen}\text{█████}$ | MediumSeaGreen       | Умеренно-зеленое море | $\color{MediumSeaGreen}\text{Текст цвета MediumSeaGreen}$
+$\color{SpringGreen}\text{█████}$ | SpringGreen          | Весенне-зеленый (Зеленая весна) | $\color{SpringGreen}\text{Текст цвета SpringGreen}$
+$\color{MediumSpringGreen}\text{█████}$ | MediumSpringGreen    | Умеренный весенний зеленый | $\color{MediumSpringGreen}\text{Текст цвета MediumSpringGreen}$
+$\color{Aquamarine}\text{█████}$ | Aquamarine           | Аквамариновый | $\color{Aquamarine}\text{Текст цвета Aquamarine}$
+$\color{Cornflower}\text{█████}$ | Cornflower           | Васильковый Крайола | $\color{Cornflower}\text{Текст цвета Cornflower}$
+$\color{MediumAquamarine}\text{█████}$ | MediumAquamarine     | Умеренный аквамариновый | $\color{MediumAquamarine}\text{Текст цвета MediumAquamarine}$
+$\color{CadetBlue}\text{█████}$ | CadetBlue            | Кадетский голубой | $\color{CadetBlue}\text{Текст цвета CadetBlue}$
+$\color{DarkCyan}\text{█████}$ | DarkCyan             | Темный циан | $\color{DarkCyan}\text{Текст цвета DarkCyan}$
+$\color{Teal}\text{█████}$ | Teal                 | Цвет окраски птицы чирок (Сине-зеленый) | $\color{Teal}\text{Текст цвета Teal}$
+$\color{LightSeaGreen}\text{█████}$ | LightSeaGreen        | Светлое зеленое море | $\color{LightSeaGreen}\text{Текст цвета LightSeaGreen}$
+$\color{Turquoise}\text{█████}$ | Turquoise            | Светло-бирюзовый | $\color{Turquoise}\text{Текст цвета Turquoise}$
+$\color{MediumTurquoise}\text{█████}$ | MediumTurquoise      | Умеренно-бирюзовый | $\color{MediumTurquoise}\text{Текст цвета MediumTurquoise}$
+$\color{DarkTurquoise}\text{█████}$ | DarkTurquoise        | Темно-бирюзовый | $\color{DarkTurquoise}\text{Текст цвета DarkTurquoise}$
+$\color{Aqua}\text{█████}$ | Aqua                 | Циан, Цвет морской волны | $\color{Aqua}\text{Текст цвета Aqua}$
+$\color{Cyan}\text{█████}$ | Cyan                 | Циан, Цвет морской волны | $\color{Cyan}\text{Текст цвета Cyan}$
+$\color{DeepSkyBlue}\text{█████}$ | DeepSkyBlue          | Голубой (Морозное небо) | $\color{DeepSkyBlue}\text{Текст цвета DeepSkyBlue}$
+$\color{DodgerBlue}\text{█████}$ | DodgerBlue           | Защитно-синий | $\color{DodgerBlue}\text{Текст цвета DodgerBlue}$
+$\color{SteelBlue}\text{█████}$ | SteelBlue            | Синяя сталь | $\color{SteelBlue}\text{Текст цвета SteelBlue}$
+$\color{SkyBlue}\text{█████}$ | SkyBlue              | Городское небо (Пасмурно-небесный) | $\color{SkyBlue}\text{Текст цвета SkyBlue}$
+$\color{LightSkyBlue}\text{█████}$ | LightSkyBlue         | Светлый небесно-голубой | $\color{LightSkyBlue}\text{Текст цвета LightSkyBlue}$
+$\color{LightBlue}\text{█████}$ | LightBlue            | Светло-голубой | $\color{LightBlue}\text{Текст цвета LightBlue}$
+$\color{PowderBlue}\text{█████}$ | PowderBlue           | Пыльный голубой | $\color{PowderBlue}\text{Текст цвета PowderBlue}$
+$\color{PaleTurquoise}\text{█████}$ | PaleTurquoise        | Бледно-синий | $\color{PaleTurquoise}\text{Текст цвета PaleTurquoise}$
+$\color{LightCyan}\text{█████}$ | LightCyan            | Светлый циан | $\color{LightCyan}\text{Текст цвета LightCyan}$
+$\color{Azure}\text{█████}$ | Azure                | Небесная лазурь | $\color{Azure}\text{Текст цвета Azure}$
+$\color{MintCream}\text{█████}$ | MintCream            | Мятно-кремовый | $\color{MintCream}\text{Текст цвета MintCream}$
+$\color{AliceBlue}\text{█████}$ | AliceBlue            | Голубая Элис | $\color{AliceBlue}\text{Текст цвета AliceBlue}$
+$\color{LightSteelBlue}\text{█████}$ | LightSteelBlue       | Светло-стальной синий | $\color{LightSteelBlue}\text{Текст цвета LightSteelBlue}$
+$\color{RoyalBlue}\text{█████}$ | RoyalBlue            | Королевский синий | $\color{RoyalBlue}\text{Текст цвета RoyalBlue}$
+$\color{Blue}\text{█████}$ | Blue                 | Синий | $\color{Blue}\text{Текст цвета Blue}$
+$\color{MediumBlue}\text{█████}$ | MediumBlue           | Умеренный синий | $\color{MediumBlue}\text{Текст цвета MediumBlue}$
+$\color{MidnightBlue}\text{█████}$ | MidnightBlue         | Полуночный синий | $\color{MidnightBlue}\text{Текст цвета MidnightBlue}$
+$\color{Navy}\text{█████}$ | Navy                 | Темно-синий (Цвет формы морских офицеров) | $\color{Navy}\text{Текст цвета Navy}$
+$\color{DarkBlue}\text{█████}$ | DarkBlue             | Темный ультрамариновый | $\color{DarkBlue}\text{Текст цвета DarkBlue}$
+$\color{DarkSlateBlue}\text{█████}$ | DarkSlateBlue        | Темный аспидно-синий | $\color{DarkSlateBlue}\text{Текст цвета DarkSlateBlue}$
+$\color{SlateBlue}\text{█████}$ | SlateBlue            | Аспидно-синий | $\color{SlateBlue}\text{Текст цвета SlateBlue}$
+$\color{MediumSlateBlue}\text{█████}$ | MediumSlateBlue      | Умеренный аспидно-синий | $\color{MediumSlateBlue}\text{Текст цвета MediumSlateBlue}$
+$\color{MediumPurple}\text{█████}$ | MediumPurple         | Умеренный пурпурный | $\color{MediumPurple}\text{Текст цвета MediumPurple}$
+$\color{Lavender}\text{█████}$ | Lavender             | Лаванда (Лавандовый) | $\color{Lavender}\text{Текст цвета Lavender}$
+$\color{LavenderBlush}\text{█████}$ | LavenderBlush        | Розово-лавандовый | $\color{LavenderBlush}\text{Текст цвета LavenderBlush}$
+$\color{Thistle}\text{█████}$ | Thistle              | Чертополох | $\color{Thistle}\text{Текст цвета Thistle}$
+$\color{Plum}\text{█████}$ | Plum                 | Светлая слива | $\color{Plum}\text{Текст цвета Plum}$
+$\color{Violet}\text{█████}$ | Violet               | Розово-фиолетовый | $\color{Violet}\text{Текст цвета Violet}$
+$\color{Orchid}\text{█████}$ | Orchid               | Орхидея | $\color{Orchid}\text{Текст цвета Orchid}$
+$\color{MediumOrchid}\text{█████}$ | MediumOrchid         | Умеренный цвет орхидеи | $\color{MediumOrchid}\text{Текст цвета MediumOrchid}$
+$\color{BlueViolet}\text{█████}$ | BlueViolet           | Сине-лиловый | $\color{BlueViolet}\text{Текст цвета BlueViolet}$
+$\color{DarkViolet}\text{█████}$ | DarkViolet           | Темно-фиолетовый | $\color{DarkViolet}\text{Текст цвета DarkViolet}$
+$\color{Purple}\text{█████}$ | Purple               | Пурпурный | $\color{Purple}\text{Текст цвета Purple}$
+$\color{Indigo}\text{█████}$ | Indigo               | Индиго | $\color{Indigo}\text{Текст цвета Indigo}$
+$\color{DarkMagenta}\text{█████}$ | DarkMagenta          | Темная маджента | $\color{DarkMagenta}\text{Текст цвета DarkMagenta}$
+$\color{DarkOrchid}\text{█████}$ | DarkOrchid           | Темная орхидея | $\color{DarkOrchid}\text{Текст цвета DarkOrchid}$
+$\color{Fuchsia}\text{█████}$ | Fuchsia              | Маджента, Фуксия (Пурпурный) | $\color{Fuchsia}\text{Текст цвета Fuchsia}$
+$\color{Magenta}\text{█████}$ | Magenta              | Маджента, Фуксия (Пурпурный) | $\color{Magenta}\text{Текст цвета Magenta}$
+$\color{MediumVioletRed}\text{█████}$ | MediumVioletRed      | Умеренный фиолетово-красный | $\color{MediumVioletRed}\text{Текст цвета MediumVioletRed}$
+$\color{DeepPink}\text{█████}$ | DeepPink             | Глубокий розовый | $\color{DeepPink}\text{Текст цвета DeepPink}$
+$\color{HotPink}\text{█████}$ | HotPink              | Ярко-розовый | $\color{HotPink}\text{Текст цвета HotPink}$
+$\color{Pink}\text{█████}$ | Pink                 | Розовый | $\color{Pink}\text{Текст цвета Pink}$
+$\color{LightPink}\text{█████}$ | LightPink            | Светло-розовый | $\color{LightPink}\text{Текст цвета LightPink}$
+$\color{MistyRose}\text{█████}$ | MistyRose            | Тускло-розовый | $\color{MistyRose}\text{Текст цвета MistyRose}$
+$\color{OldLace}\text{█████}$ | OldLace              | Старое кружево | $\color{OldLace}\text{Текст цвета OldLace}$
+$\color{Seashell}\text{█████}$ | Seashell             | Цвет морской раковины (Морская пена) | $\color{Seashell}\text{Текст цвета Seashell}$
+$\color{PaleVioletRed}\text{█████}$ | PaleVioletRed        | Лиловый | $\color{PaleVioletRed}\text{Текст цвета PaleVioletRed}$
+$\color{RosyBrown}\text{█████}$ | RosyBrown            | Розово-коричневый | $\color{RosyBrown}\text{Текст цвета RosyBrown}$
+$\color{SandyBrown}\text{█████}$ | SandyBrown           | Красный песок | $\color{SandyBrown}\text{Текст цвета SandyBrown}$
+$\color{Orange}\text{█████}$ | Orange               | Оранжевый | $\color{Orange}\text{Текст цвета Orange}$
+$\color{DarkOrange}\text{█████}$ | DarkOrange           | Темно-оранжевый | $\color{DarkOrange}\text{Текст цвета DarkOrange}$
+$\color{Chocolate}\text{█████}$ | Chocolate            | Шоколадный | $\color{Chocolate}\text{Текст цвета Chocolate}$
+$\color{Sienna}\text{█████}$ | Sienna               | Сиена | $\color{Sienna}\text{Текст цвета Sienna}$
+$\color{SaddleBrown}\text{█████}$ | SaddleBrown          | Коричневый цвета кожанного седла для лошади | $\color{SaddleBrown}\text{Текст цвета SaddleBrown}$
+$\color{Maroon}\text{█████}$ | Maroon               | Коричнево-малиновый | $\color{Maroon}\text{Текст цвета Maroon}$
+$\color{DarkRed}\text{█████}$ | DarkRed              | Темно-красный | $\color{DarkRed}\text{Текст цвета DarkRed}$
+$\color{Brown}\text{█████}$ | Brown                | Коричнево-бордовый | $\color{Brown}\text{Текст цвета Brown}$
+$\color{FireBrick}\text{█████}$ | FireBrick            | Огнеупорный кирпич | $\color{FireBrick}\text{Текст цвета FireBrick}$
+$\color{Crimson}\text{█████}$ | Crimson              | Малиновый | $\color{Crimson}\text{Текст цвета Crimson}$
+$\color{IndianRed}\text{█████}$ | IndianRed            | Индийский красный, каштановый | $\color{IndianRed}\text{Текст цвета IndianRed}$
+$\color{DarkSalmon}\text{█████}$ | DarkSalmon           | Темный сомон | $\color{DarkSalmon}\text{Текст цвета DarkSalmon}$
+$\color{LightCoral}\text{█████}$ | LightCoral           | Светлый коралловый | $\color{LightCoral}\text{Текст цвета LightCoral}$
+$\color{Salmon}\text{█████}$ | Salmon               | Сомон | $\color{Salmon}\text{Текст цвета Salmon}$
+$\color{LightSalmon}\text{█████}$ | LightSalmon          | Светлый сомон | $\color{LightSalmon}\text{Текст цвета LightSalmon}$
+$\color{Coral}\text{█████}$ | Coral                | Коралловый | $\color{Coral}\text{Текст цвета Coral}$
+$\color{Tomato}\text{█████}$ | Tomato               | Томатный | $\color{Tomato}\text{Текст цвета Tomato}$
+$\color{OrangeRed}\text{█████}$ | OrangeRed            | Оранжево-красный | $\color{OrangeRed}\text{Текст цвета OrangeRed}$
+$\color{Red}\text{█████}$ | Red                  | Красный | $\color{Red}\text{Текст цвета Red}$
 
 _Источник: Игнат Александров, Словарь цветов. Формат DSL, версия 2 (сортировка от yozhic)._  
 
 
 ## Сортировка по цветовой гамме (второй способ)
 
-Цвет | Образец
-:--- |:-------
-black | $\color{black}\text{Образец текста, выделенного цветом black}$
-dimgray | $\color{dimgray}\text{Образец текста, выделенного цветом dimgray}$
-gray | $\color{gray}\text{Образец текста, выделенного цветом gray}$
-darkgray | $\color{darkgray}\text{Образец текста, выделенного цветом darkgray}$
-silver | $\color{silver}\text{Образец текста, выделенного цветом silver}$
-lightgrey | $\color{lightgrey}\text{Образец текста, выделенного цветом lightgrey}$
-gainsboro | $\color{gainsboro}\text{Образец текста, выделенного цветом gainsboro}$
-whitesmoke | $\color{whitesmoke}\text{Образец текста, выделенного цветом whitesmoke}$
-white | $\color{white}\text{Образец текста, выделенного цветом white}$
-snow | $\color{snow}\text{Образец текста, выделенного цветом snow}$
-rosybrown | $\color{rosybrown}\text{Образец текста, выделенного цветом rosybrown}$
-lightcoral | $\color{lightcoral}\text{Образец текста, выделенного цветом lightcoral}$
-indianred | $\color{indianred}\text{Образец текста, выделенного цветом indianred}$
-brown | $\color{brown}\text{Образец текста, выделенного цветом brown}$
-firebrick | $\color{firebrick}\text{Образец текста, выделенного цветом firebrick}$
-maroon | $\color{maroon}\text{Образец текста, выделенного цветом maroon}$
-darkred | $\color{darkred}\text{Образец текста, выделенного цветом darkred}$
-red | $\color{red}\text{Образец текста, выделенного цветом red}$
-salmon | $\color{salmon}\text{Образец текста, выделенного цветом salmon}$
-mistyrose | $\color{mistyrose}\text{Образец текста, выделенного цветом mistyrose}$
-tomato | $\color{tomato}\text{Образец текста, выделенного цветом tomato}$
-darksalmon | $\color{darksalmon}\text{Образец текста, выделенного цветом darksalmon}$
-coral | $\color{coral}\text{Образец текста, выделенного цветом coral}$
-orangered | $\color{orangered}\text{Образец текста, выделенного цветом orangered}$
-lightsalmon | $\color{lightsalmon}\text{Образец текста, выделенного цветом lightsalmon}$
-sienna | $\color{sienna}\text{Образец текста, выделенного цветом sienna}$
-seashell | $\color{seashell}\text{Образец текста, выделенного цветом seashell}$
-saddlebrown | $\color{saddlebrown}\text{Образец текста, выделенного цветом saddlebrown}$
-chocolate | $\color{chocolate}\text{Образец текста, выделенного цветом chocolate}$
-peachpuff | $\color{peachpuff}\text{Образец текста, выделенного цветом peachpuff}$
-sandybrown | $\color{sandybrown}\text{Образец текста, выделенного цветом sandybrown}$
-linen | $\color{linen}\text{Образец текста, выделенного цветом linen}$
-peru | $\color{peru}\text{Образец текста, выделенного цветом peru}$
-bisque | $\color{bisque}\text{Образец текста, выделенного цветом bisque}$
-darkorange | $\color{darkorange}\text{Образец текста, выделенного цветом darkorange}$
-antiquewhite | $\color{antiquewhite}\text{Образец текста, выделенного цветом antiquewhite}$
-tan | $\color{tan}\text{Образец текста, выделенного цветом tan}$
-burlywood | $\color{burlywood}\text{Образец текста, выделенного цветом burlywood}$
-blanchedalmond | $\color{blanchedalmond}\text{Образец текста, выделенного цветом blanchedalmond}$
-navajowhite | $\color{navajowhite}\text{Образец текста, выделенного цветом navajowhite}$
-papayawhip | $\color{papayawhip}\text{Образец текста, выделенного цветом papayawhip}$
-moccasin | $\color{moccasin}\text{Образец текста, выделенного цветом moccasin}$
-oldlace | $\color{oldlace}\text{Образец текста, выделенного цветом oldlace}$
-wheat | $\color{wheat}\text{Образец текста, выделенного цветом wheat}$
-orange | $\color{orange}\text{Образец текста, выделенного цветом orange}$
-floralwhite | $\color{floralwhite}\text{Образец текста, выделенного цветом floralwhite}$
-goldenrod | $\color{goldenrod}\text{Образец текста, выделенного цветом goldenrod}$
-darkgoldenrod | $\color{darkgoldenrod}\text{Образец текста, выделенного цветом darkgoldenrod}$
-cornsilk | $\color{cornsilk}\text{Образец текста, выделенного цветом cornsilk}$
-lemonchiffon | $\color{lemonchiffon}\text{Образец текста, выделенного цветом lemonchiffon}$
-khaki | $\color{khaki}\text{Образец текста, выделенного цветом khaki}$
-palegoldenrod | $\color{palegoldenrod}\text{Образец текста, выделенного цветом palegoldenrod}$
-darkkhaki | $\color{darkkhaki}\text{Образец текста, выделенного цветом darkkhaki}$
-ivory | $\color{ivory}\text{Образец текста, выделенного цветом ivory}$
-beige | $\color{beige}\text{Образец текста, выделенного цветом beige}$
-lightyellow | $\color{lightyellow}\text{Образец текста, выделенного цветом lightyellow}$
-olive | $\color{olive}\text{Образец текста, выделенного цветом olive}$
-yellow | $\color{yellow}\text{Образец текста, выделенного цветом yellow}$
-olivedrab | $\color{olivedrab}\text{Образец текста, выделенного цветом olivedrab}$
-yellowgreen | $\color{yellowgreen}\text{Образец текста, выделенного цветом yellowgreen}$
-darkolivegreen | $\color{darkolivegreen}\text{Образец текста, выделенного цветом darkolivegreen}$
-greenyellow | $\color{greenyellow}\text{Образец текста, выделенного цветом greenyellow}$
-lawngreen | $\color{lawngreen}\text{Образец текста, выделенного цветом lawngreen}$
-chartreuse | $\color{chartreuse}\text{Образец текста, выделенного цветом chartreuse}$
-honeydew | $\color{honeydew}\text{Образец текста, выделенного цветом honeydew}$
-darkseagreen | $\color{darkseagreen}\text{Образец текста, выделенного цветом darkseagreen}$
-lightgreen | $\color{lightgreen}\text{Образец текста, выделенного цветом lightgreen}$
-palegreen | $\color{palegreen}\text{Образец текста, выделенного цветом palegreen}$
-forestgreen | $\color{forestgreen}\text{Образец текста, выделенного цветом forestgreen}$
-limegreen | $\color{limegreen}\text{Образец текста, выделенного цветом limegreen}$
-green | $\color{green}\text{Образец текста, выделенного цветом green}$
-lime | $\color{lime}\text{Образец текста, выделенного цветом lime}$
-mediumseagreen | $\color{mediumseagreen}\text{Образец текста, выделенного цветом mediumseagreen}$
-mintcream | $\color{mintcream}\text{Образец текста, выделенного цветом mintcream}$
-springgreen | $\color{springgreen}\text{Образец текста, выделенного цветом springgreen}$
-mediumspringgreen | $\color{mediumspringgreen}\text{Образец текста, выделенного цветом mediumspringgreen}$
-mediumaquamarine | $\color{mediumaquamarine}\text{Образец текста, выделенного цветом mediumaquamarine}$
-aquamarine | $\color{aquamarine}\text{Образец текста, выделенного цветом aquamarine}$
-turquoise | $\color{turquoise}\text{Образец текста, выделенного цветом turquoise}$
-lightseagreen | $\color{lightseagreen}\text{Образец текста, выделенного цветом lightseagreen}$
-mediumturquoise | $\color{mediumturquoise}\text{Образец текста, выделенного цветом mediumturquoise}$
-azure | $\color{azure}\text{Образец текста, выделенного цветом azure}$
-paleturquoise | $\color{paleturquoise}\text{Образец текста, выделенного цветом paleturquoise}$
-darkslategray | $\color{darkslategray}\text{Образец текста, выделенного цветом darkslategray}$
-teal | $\color{teal}\text{Образец текста, выделенного цветом teal}$
-darkcyan | $\color{darkcyan}\text{Образец текста, выделенного цветом darkcyan}$
-aqua | $\color{aqua}\text{Образец текста, выделенного цветом aqua}$
-cyan | $\color{cyan}\text{Образец текста, выделенного цветом cyan}$
-lightcyan | $\color{lightcyan}\text{Образец текста, выделенного цветом lightcyan}$
-darkturquoise | $\color{darkturquoise}\text{Образец текста, выделенного цветом darkturquoise}$
-cadetblue | $\color{cadetblue}\text{Образец текста, выделенного цветом cadetblue}$
-powderblue | $\color{powderblue}\text{Образец текста, выделенного цветом powderblue}$
-lightblue | $\color{lightblue}\text{Образец текста, выделенного цветом lightblue}$
-deepskyblue | $\color{deepskyblue}\text{Образец текста, выделенного цветом deepskyblue}$
-skyblue | $\color{skyblue}\text{Образец текста, выделенного цветом skyblue}$
-lightskyblue | $\color{lightskyblue}\text{Образец текста, выделенного цветом lightskyblue}$
-steelblue | $\color{steelblue}\text{Образец текста, выделенного цветом steelblue}$
-aliceblue | $\color{aliceblue}\text{Образец текста, выделенного цветом aliceblue}$
-lightslategray | $\color{lightslategray}\text{Образец текста, выделенного цветом lightslategray}$
-dodgerblue | $\color{dodgerblue}\text{Образец текста, выделенного цветом dodgerblue}$
-cornflowerblue | $\color{cornflowerblue}\text{Образец текста, выделенного цветом cornflowerblue}$
-royalblue | $\color{royalblue}\text{Образец текста, выделенного цветом royalblue}$
-ghostwhite | $\color{ghostwhite}\text{Образец текста, выделенного цветом ghostwhite}$
-lavender | $\color{lavender}\text{Образец текста, выделенного цветом lavender}$
-midnightblue | $\color{midnightblue}\text{Образец текста, выделенного цветом midnightblue}$
-navy | $\color{navy}\text{Образец текста, выделенного цветом navy}$
-darkblue | $\color{darkblue}\text{Образец текста, выделенного цветом darkblue}$
-mediumblue | $\color{mediumblue}\text{Образец текста, выделенного цветом mediumblue}$
-blue | $\color{blue}\text{Образец текста, выделенного цветом blue}$
-darkslateblue | $\color{darkslateblue}\text{Образец текста, выделенного цветом darkslateblue}$
-slateblue | $\color{slateblue}\text{Образец текста, выделенного цветом slateblue}$
-mediumslateblue | $\color{mediumslateblue}\text{Образец текста, выделенного цветом mediumslateblue}$
-mediumpurple | $\color{mediumpurple}\text{Образец текста, выделенного цветом mediumpurple}$
-blueviolet | $\color{blueviolet}\text{Образец текста, выделенного цветом blueviolet}$
-indigo | $\color{indigo}\text{Образец текста, выделенного цветом indigo}$
-darkorchid | $\color{darkorchid}\text{Образец текста, выделенного цветом darkorchid}$
-darkviolet | $\color{darkviolet}\text{Образец текста, выделенного цветом darkviolet}$
-mediumorchid | $\color{mediumorchid}\text{Образец текста, выделенного цветом mediumorchid}$
-thistle | $\color{thistle}\text{Образец текста, выделенного цветом thistle}$
-plum | $\color{plum}\text{Образец текста, выделенного цветом plum}$
-violet | $\color{violet}\text{Образец текста, выделенного цветом violet}$
-fuchsia | $\color{fuchsia}\text{Образец текста, выделенного цветом fuchsia}$
-magenta | $\color{magenta}\text{Образец текста, выделенного цветом magenta}$
-mediumvioletred | $\color{mediumvioletred}\text{Образец текста, выделенного цветом mediumvioletred}$
-deeppink | $\color{deeppink}\text{Образец текста, выделенного цветом deeppink}$
-hotpink | $\color{hotpink}\text{Образец текста, выделенного цветом hotpink}$
-lavenderblush | $\color{lavenderblush}\text{Образец текста, выделенного цветом lavenderblush}$
-palevioletred | $\color{palevioletred}\text{Образец текста, выделенного цветом palevioletred}$
-crimson | $\color{crimson}\text{Образец текста, выделенного цветом crimson}$
-lightpink | $\color{lightpink}\text{Образец текста, выделенного цветом lightpink}$
+Палитра | Color | Цвет | Образец
+:------ |:----- |:---- |:-------
+$\color{Black}\text{█████}$ | Black             | Черный | $\color{Black}\text{Текст цвета Black}$
+$\color{DimGray}\text{█████}$ | DimGray           | Тусклый серый | $\color{DimGray}\text{Текст цвета DimGray}$
+$\color{Gray}\text{█████}$ | Gray              | Серый | $\color{Gray}\text{Текст цвета Gray}$
+$\color{DarkGray}\text{█████}$ | DarkGray          | Темно-серый | $\color{DarkGray}\text{Текст цвета DarkGray}$
+$\color{Silver}\text{█████}$ | Silver            | Серебряный | $\color{Silver}\text{Текст цвета Silver}$
+$\color{LightGray}\text{█████}$ | LightGray         | Светло-серый | $\color{LightGray}\text{Текст цвета LightGray}$
+$\color{Gainsboro}\text{█████}$ | Gainsboro         | Гейнсборо | $\color{Gainsboro}\text{Текст цвета Gainsboro}$
+$\color{WhiteSmoke}\text{█████}$ | WhiteSmoke        | Дымчато-белый | $\color{WhiteSmoke}\text{Текст цвета WhiteSmoke}$
+$\color{White}\text{█████}$ | White             | Белый | $\color{White}\text{Текст цвета White}$
+$\color{Snow}\text{█████}$ | Snow              | Белоснежный | $\color{Snow}\text{Текст цвета Snow}$
+$\color{RosyBrown}\text{█████}$ | RosyBrown         | Розово-коричневый | $\color{RosyBrown}\text{Текст цвета RosyBrown}$
+$\color{LightCoral}\text{█████}$ | LightCoral        | Светлый коралловый | $\color{LightCoral}\text{Текст цвета LightCoral}$
+$\color{IndianRed}\text{█████}$ | IndianRed         | Индийский красный, каштановый | $\color{IndianRed}\text{Текст цвета IndianRed}$
+$\color{Brown}\text{█████}$ | Brown             | Коричнево-бордовый | $\color{Brown}\text{Текст цвета Brown}$
+$\color{FireBrick}\text{█████}$ | FireBrick         | Огнеупорный кирпич | $\color{FireBrick}\text{Текст цвета FireBrick}$
+$\color{Maroon}\text{█████}$ | Maroon            | Коричнево-малиновый | $\color{Maroon}\text{Текст цвета Maroon}$
+$\color{DarkRed}\text{█████}$ | DarkRed           | Темно-красный | $\color{DarkRed}\text{Текст цвета DarkRed}$
+$\color{Red}\text{█████}$ | Red               | Красный | $\color{Red}\text{Текст цвета Red}$
+$\color{Salmon}\text{█████}$ | Salmon            | Сомон | $\color{Salmon}\text{Текст цвета Salmon}$
+$\color{MistyRose}\text{█████}$ | MistyRose         | Тускло-розовый | $\color{MistyRose}\text{Текст цвета MistyRose}$
+$\color{Tomato}\text{█████}$ | Tomato            | Томатный | $\color{Tomato}\text{Текст цвета Tomato}$
+$\color{DarkSalmon}\text{█████}$ | DarkSalmon        | Темный сомон | $\color{DarkSalmon}\text{Текст цвета DarkSalmon}$
+$\color{Coral}\text{█████}$ | Coral             | Коралловый | $\color{Coral}\text{Текст цвета Coral}$
+$\color{OrangeRed}\text{█████}$ | OrangeRed         | Оранжево-красный | $\color{OrangeRed}\text{Текст цвета OrangeRed}$
+$\color{LightSalmon}\text{█████}$ | LightSalmon       | Светлый сомон | $\color{LightSalmon}\text{Текст цвета LightSalmon}$
+$\color{Sienna}\text{█████}$ | Sienna            | Сиена | $\color{Sienna}\text{Текст цвета Sienna}$
+$\color{Seashell}\text{█████}$ | Seashell          | Цвет морской раковины (Морская пена) | $\color{Seashell}\text{Текст цвета Seashell}$
+$\color{SaddleBrown}\text{█████}$ | SaddleBrown       | Коричневый цвета кожанного седла для лошади | $\color{SaddleBrown}\text{Текст цвета SaddleBrown}$
+$\color{Chocolate}\text{█████}$ | Chocolate         | Шоколадный | $\color{Chocolate}\text{Текст цвета Chocolate}$
+$\color{PeachPuff}\text{█████}$ | PeachPuff         | Темно-персиковый | $\color{PeachPuff}\text{Текст цвета PeachPuff}$
+$\color{SandyBrown}\text{█████}$ | SandyBrown        | Красный песок | $\color{SandyBrown}\text{Текст цвета SandyBrown}$
+$\color{Linen}\text{█████}$ | Linen             | Льняной | $\color{Linen}\text{Текст цвета Linen}$
+$\color{Peru}\text{█████}$ | Peru              | Перу | $\color{Peru}\text{Текст цвета Peru}$
+$\color{Bisque}\text{█████}$ | Bisque            | Бисквитный | $\color{Bisque}\text{Текст цвета Bisque}$
+$\color{DarkOrange}\text{█████}$ | DarkOrange        | Темно-оранжевый | $\color{DarkOrange}\text{Текст цвета DarkOrange}$
+$\color{AntiqueWhite}\text{█████}$ | AntiqueWhite      | Белый антик | $\color{AntiqueWhite}\text{Текст цвета AntiqueWhite}$
+$\color{Tan}\text{█████}$ | Tan               | Цвет загара (Желто-коричневый) | $\color{Tan}\text{Текст цвета Tan}$
+$\color{BurlyWood}\text{█████}$ | BurlyWood         | Песочно-коричневый | $\color{BurlyWood}\text{Текст цвета BurlyWood}$
+$\color{BlanchedAlmond}\text{█████}$ | BlanchedAlmond    | Очищенный миндаль | $\color{BlanchedAlmond}\text{Текст цвета BlanchedAlmond}$
+$\color{NavajoWhite}\text{█████}$ | NavajoWhite       | Белый навахо | $\color{NavajoWhite}\text{Текст цвета NavajoWhite}$
+$\color{PapayaWhip}\text{█████}$ | PapayaWhip        | Побег папайи | $\color{PapayaWhip}\text{Текст цвета PapayaWhip}$
+$\color{Moccasin}\text{█████}$ | Moccasin          | Мокасиновый | $\color{Moccasin}\text{Текст цвета Moccasin}$
+$\color{OldLace}\text{█████}$ | OldLace           | Старое кружево | $\color{OldLace}\text{Текст цвета OldLace}$
+$\color{Wheat}\text{█████}$ | Wheat             | Пшеничный | $\color{Wheat}\text{Текст цвета Wheat}$
+$\color{Orange}\text{█████}$ | Orange            | Оранжевый | $\color{Orange}\text{Текст цвета Orange}$
+$\color{FloralWhite}\text{█████}$ | FloralWhite       | Цветочный белый | $\color{FloralWhite}\text{Текст цвета FloralWhite}$
+$\color{Goldenrod}\text{█████}$ | Goldenrod         | Золотисто-березовый | $\color{Goldenrod}\text{Текст цвета Goldenrod}$
+$\color{DarkGoldenrod}\text{█████}$ | DarkGoldenRod     | Темный золотарник (Темно-золотой) | $\color{DarkGoldenrod}\text{Текст цвета DarkGoldenrod}$
+$\color{Cornsilk}\text{█████}$ | Cornsilk          | Кукурузный волос | $\color{Cornsilk}\text{Текст цвета Cornsilk}$
+$\color{LemonChiffon}\text{█████}$ | LemonChiffon      | Лимонно-кремовый | $\color{LemonChiffon}\text{Текст цвета LemonChiffon}$
+$\color{Khaki}\text{█████}$ | Khaki             | Светлый хаки | $\color{Khaki}\text{Текст цвета Khaki}$
+$\color{PaleGoldenrod}\text{█████}$ | PaleGoldenrod     | Бледно-золотистый | $\color{PaleGoldenrod}\text{Текст цвета PaleGoldenrod}$
+$\color{DarkKhaki}\text{█████}$ | DarkKhaki         | Темный хаки | $\color{DarkKhaki}\text{Текст цвета DarkKhaki}$
+$\color{Ivory}\text{█████}$ | Ivory             | Слоновая кость | $\color{Ivory}\text{Текст цвета Ivory}$
+$\color{Beige}\text{█████}$ | Beige             | Бежевый | $\color{Beige}\text{Текст цвета Beige}$
+$\color{LightYellow}\text{█████}$ | LightYellow       | Светло-желтый | $\color{LightYellow}\text{Текст цвета LightYellow}$
+$\color{Olive}\text{█████}$ | Olive             | Оливковый | $\color{Olive}\text{Текст цвета Olive}$
+$\color{Yellow}\text{█████}$ | Yellow            | Желтый | $\color{Yellow}\text{Текст цвета Yellow}$
+$\color{OliveDrab}\text{█████}$ | OliveDrab         | Нежно-оливковый | $\color{OliveDrab}\text{Текст цвета OliveDrab}$
+$\color{YellowGreen}\text{█████}$ | YellowGreen       | Желто-зеленый | $\color{YellowGreen}\text{Текст цвета YellowGreen}$
+$\color{DarkOliveGreen}\text{█████}$ | DarkOliveGreen    | Темный оливково-зеленый | $\color{DarkOliveGreen}\text{Текст цвета DarkOliveGreen}$
+$\color{GreenYellow}\text{█████}$ | GreenYellow       | Зелено-желтый | $\color{GreenYellow}\text{Текст цвета GreenYellow}$
+$\color{LawnGreen}\text{█████}$ | LawnGreen         | Зеленая лужайка | $\color{LawnGreen}\text{Текст цвета LawnGreen}$
+$\color{Chartreuse}\text{█████}$ | Chartreuse        | Шартрез, Ядовито-зеленый | $\color{Chartreuse}\text{Текст цвета Chartreuse}$
+$\color{Honeydew}\text{█████}$ | Honeydew          | Медовая роса | $\color{Honeydew}\text{Текст цвета Honeydew}$
+$\color{DarkSeaGreen}\text{█████}$ | DarkSeaGreen      | Темное зеленое море | $\color{DarkSeaGreen}\text{Текст цвета DarkSeaGreen}$
+$\color{LightGreen}\text{█████}$ | LightGreen        | Светло-зеленый | $\color{LightGreen}\text{Текст цвета LightGreen}$
+$\color{PaleGreen}\text{█████}$ | PaleGreen         | Бледный зеленый | $\color{PaleGreen}\text{Текст цвета PaleGreen}$
+$\color{ForestGreen}\text{█████}$ | ForestGreen       | Лесной зеленый | $\color{ForestGreen}\text{Текст цвета ForestGreen}$
+$\color{LimeGreen}\text{█████}$ | LimeGreen         | Лаймово-зеленый | $\color{LimeGreen}\text{Текст цвета LimeGreen}$
+$\color{Green}\text{█████}$ | Green             | Зеленый | $\color{Green}\text{Текст цвета Green}$
+$\color{Lime}\text{█████}$ | Lime              | Лайм | $\color{Lime}\text{Текст цвета Lime}$
+$\color{MediumSeaGreen}\text{█████}$ | MediumSeaGreen    | Умеренно-зеленое море | $\color{MediumSeaGreen}\text{Текст цвета MediumSeaGreen}$
+$\color{MintCream}\text{█████}$ | MintCream         | Мятно-кремовый | $\color{MintCream}\text{Текст цвета MintCream}$
+$\color{SpringGreen}\text{█████}$ | SpringGreen       | Весенне-зеленый (Зеленая весна) | $\color{SpringGreen}\text{Текст цвета SpringGreen}$
+$\color{MediumSpringGreen}\text{█████}$ | MediumSpringGreen | Умеренный весенний зеленый | $\color{MediumSpringGreen}\text{Текст цвета MediumSpringGreen}$
+$\color{MediumAquamarine}\text{█████}$ | MediumAquamarine  | Умеренный аквамариновый | $\color{MediumAquamarine}\text{Текст цвета MediumAquamarine}$
+$\color{Aquamarine}\text{█████}$ | Aquamarine        | Аквамариновый | $\color{Aquamarine}\text{Текст цвета Aquamarine}$
+$\color{Turquoise}\text{█████}$ | Turquoise         | Светло-бирюзовый | $\color{Turquoise}\text{Текст цвета Turquoise}$
+$\color{LightSeaGreen}\text{█████}$ | LightSeaGreen     | Светлое зеленое море | $\color{LightSeaGreen}\text{Текст цвета LightSeaGreen}$
+$\color{MediumTurquoise}\text{█████}$ | MediumTurquoise   | Умеренно-бирюзовый | $\color{MediumTurquoise}\text{Текст цвета MediumTurquoise}$
+$\color{Azure}\text{█████}$ | Azure             | Небесная лазурь | $\color{Azure}\text{Текст цвета Azure}$
+$\color{PaleTurquoise}\text{█████}$ | PaleTurquoise     | Бледно-синий | $\color{PaleTurquoise}\text{Текст цвета PaleTurquoise}$
+$\color{DarkSlateGray}\text{█████}$ | DarkSlateGray     | Аспидно-серый | $\color{DarkSlateGray}\text{Текст цвета DarkSlateGray}$
+$\color{Teal}\text{█████}$ | Teal              | Цвет окраски птицы чирок (Сине-зеленый) | $\color{Teal}\text{Текст цвета Teal}$
+$\color{DarkCyan}\text{█████}$ | DarkCyan          | Темный циан | $\color{DarkCyan}\text{Текст цвета DarkCyan}$
+$\color{Aqua}\text{█████}$ | Aqua              | Циан, Цвет морской волны | $\color{Aqua}\text{Текст цвета Aqua}$
+$\color{Cyan}\text{█████}$ | Cyan              | Циан, Цвет морской волны | $\color{Cyan}\text{Текст цвета Cyan}$
+$\color{LightCyan}\text{█████}$ | LightCyan         | Светлый циан | $\color{LightCyan}\text{Текст цвета LightCyan}$
+$\color{DarkTurquoise}\text{█████}$ | DarkTurquoise     | Темно-бирюзовый | $\color{DarkTurquoise}\text{Текст цвета DarkTurquoise}$
+$\color{CadetBlue}\text{█████}$ | CadetBlue         | Кадетский голубой | $\color{CadetBlue}\text{Текст цвета CadetBlue}$
+$\color{PowderBlue}\text{█████}$ | PowderBlue        | Пыльный голубой | $\color{PowderBlue}\text{Текст цвета PowderBlue}$
+$\color{LightBlue}\text{█████}$ | LightBlue         | Светло-голубой | $\color{LightBlue}\text{Текст цвета LightBlue}$
+$\color{DeepSkyBlue}\text{█████}$ | DeepSkyBlue       | Голубой (Морозное небо) | $\color{DeepSkyBlue}\text{Текст цвета DeepSkyBlue}$
+$\color{SkyBlue}\text{█████}$ | SkyBlue           | Городское небо (Пасмурно-небесный) | $\color{SkyBlue}\text{Текст цвета SkyBlue}$
+$\color{LightSkyBlue}\text{█████}$ | LightSkyBlue      | Светлый небесно-голубой | $\color{LightSkyBlue}\text{Текст цвета LightSkyBlue}$
+$\color{SteelBlue}\text{█████}$ | SteelBlue         | Синяя сталь | $\color{SteelBlue}\text{Текст цвета SteelBlue}$
+$\color{AliceBlue}\text{█████}$ | AliceBlue         | Голубая Элис | $\color{AliceBlue}\text{Текст цвета AliceBlue}$
+$\color{LightSlateGray}\text{█████}$ | LightSlateGray    | Светлый аспидно-серый | $\color{LightSlateGray}\text{Текст цвета LightSlateGray}$
+$\color{DodgerBlue}\text{█████}$ | DodgerBlue        | Защитно-синий | $\color{DodgerBlue}\text{Текст цвета DodgerBlue}$
+$\color{CornflowerBlue}\text{█████}$ | CornflowerBlue    | Васильковый | $\color{CornflowerBlue}\text{Текст цвета CornflowerBlue}$
+$\color{RoyalBlue}\text{█████}$ | RoyalBlue         | Королевский синий | $\color{RoyalBlue}\text{Текст цвета RoyalBlue}$
+$\color{GhostWhite}\text{█████}$ | GhostWhite        | Призрачно-белый | $\color{GhostWhite}\text{Текст цвета GhostWhite}$
+$\color{Lavender}\text{█████}$ | Lavender          | Лаванда (Лавандовый) | $\color{Lavender}\text{Текст цвета Lavender}$
+$\color{MidnightBlue}\text{█████}$ | MidnightBlue      | Полуночный синий | $\color{MidnightBlue}\text{Текст цвета MidnightBlue}$
+$\color{Navy}\text{█████}$ | Navy              | Темно-синий (Цвет формы морских офицеров) | $\color{Navy}\text{Текст цвета Navy}$
+$\color{DarkBlue}\text{█████}$ | DarkBlue          | Темный ультрамариновый | $\color{DarkBlue}\text{Текст цвета DarkBlue}$
+$\color{MediumBlue}\text{█████}$ | MediumBlue        | Умеренный синий | $\color{MediumBlue}\text{Текст цвета MediumBlue}$
+$\color{Blue}\text{█████}$ | Blue              | Синий | $\color{Blue}\text{Текст цвета Blue}$
+$\color{DarkSlateBlue}\text{█████}$ | DarkSlateBlue     | Темный аспидно-синий | $\color{DarkSlateBlue}\text{Текст цвета DarkSlateBlue}$
+$\color{SlateBlue}\text{█████}$ | SlateBlue         | Аспидно-синий | $\color{SlateBlue}\text{Текст цвета SlateBlue}$
+$\color{MediumSlateBlue}\text{█████}$ | MediumSlateBlue   | Умеренный аспидно-синий | $\color{MediumSlateBlue}\text{Текст цвета MediumSlateBlue}$
+$\color{MediumPurple}\text{█████}$ | MediumPurple      | Умеренный пурпурный | $\color{MediumPurple}\text{Текст цвета MediumPurple}$
+$\color{BlueViolet}\text{█████}$ | BlueViolet        | Сине-лиловый | $\color{BlueViolet}\text{Текст цвета BlueViolet}$
+$\color{Indigo}\text{█████}$ | Indigo            | Индиго | $\color{Indigo}\text{Текст цвета Indigo}$
+$\color{DarkOrchid}\text{█████}$ | DarkOrchid        | Темная орхидея | $\color{DarkOrchid}\text{Текст цвета DarkOrchid}$
+$\color{DarkViolet}\text{█████}$ | DarkViolet        | Темно-фиолетовый | $\color{DarkViolet}\text{Текст цвета DarkViolet}$
+$\color{MediumOrchid}\text{█████}$ | MediumOrchid      | Умеренный цвет орхидеи | $\color{MediumOrchid}\text{Текст цвета MediumOrchid}$
+$\color{Thistle}\text{█████}$ | Thistle           | Чертополох | $\color{Thistle}\text{Текст цвета Thistle}$
+$\color{Plum}\text{█████}$ | Plum              | Светлая слива | $\color{Plum}\text{Текст цвета Plum}$
+$\color{Violet}\text{█████}$ | Violet            | Розово-фиолетовый | $\color{Violet}\text{Текст цвета Violet}$
+$\color{Fuchsia}\text{█████}$ | Fuchsia           | Маджента, Фуксия (Пурпурный) | $\color{Fuchsia}\text{Текст цвета Fuchsia}$
+$\color{Magenta}\text{█████}$ | Magenta           | Маджента, Фуксия (Пурпурный) | $\color{Magenta}\text{Текст цвета Magenta}$
+$\color{MediumVioletRed}\text{█████}$ | MediumVioletRed   | Умеренный фиолетово-красный | $\color{MediumVioletRed}\text{Текст цвета MediumVioletRed}$
+$\color{DeepPink}\text{█████}$ | DeepPink          | Глубокий розовый | $\color{DeepPink}\text{Текст цвета DeepPink}$
+$\color{HotPink}\text{█████}$ | HotPink           | Ярко-розовый | $\color{HotPink}\text{Текст цвета HotPink}$
+$\color{LavenderBlush}\text{█████}$ | LavenderBlush     | Розово-лавандовый | $\color{LavenderBlush}\text{Текст цвета LavenderBlush}$
+$\color{PaleVioletRed}\text{█████}$ | PaleVioletRed     | Лиловый | $\color{PaleVioletRed}\text{Текст цвета PaleVioletRed}$
+$\color{Crimson}\text{█████}$ | Crimson           | Малиновый | $\color{Crimson}\text{Текст цвета Crimson}$
+$\color{LightPink}\text{█████}$ | LightPink         | Светло-розовый | $\color{LightPink}\text{Текст цвета LightPink}$
 
 
 ## Сортировка по алфавиту
 
-Цвет | Образец
-:--- |:-------
-aliceblue | $\color{aliceblue}\text{Образец текста, выделенного цветом aliceblue}$
-antiquewhite | $\color{antiquewhite}\text{Образец текста, выделенного цветом antiquewhite}$
-aqua | $\color{aqua}\text{Образец текста, выделенного цветом aqua}$
-aquamarine | $\color{aquamarine}\text{Образец текста, выделенного цветом aquamarine}$
-azure | $\color{azure}\text{Образец текста, выделенного цветом azure}$
-beige | $\color{beige}\text{Образец текста, выделенного цветом beige}$
-bisque | $\color{bisque}\text{Образец текста, выделенного цветом bisque}$
-blanchedalmond | $\color{blanchedalmond}\text{Образец текста, выделенного цветом blanchedalmond}$
-blue | $\color{blue}\text{Образец текста, выделенного цветом blue}$
-blueviolet | $\color{blueviolet}\text{Образец текста, выделенного цветом blueviolet}$
-brown | $\color{brown}\text{Образец текста, выделенного цветом brown}$
-burlywood | $\color{burlywood}\text{Образец текста, выделенного цветом burlywood}$
-cadetblue | $\color{cadetblue}\text{Образец текста, выделенного цветом cadetblue}$
-chartreuse | $\color{chartreuse}\text{Образец текста, выделенного цветом chartreuse}$
-chocolate | $\color{chocolate}\text{Образец текста, выделенного цветом chocolate}$
-coral | $\color{coral}\text{Образец текста, выделенного цветом coral}$
-cornflower | $\color{cornflower}\text{Образец текста, выделенного цветом cornflower}$
-cornsilk | $\color{cornsilk}\text{Образец текста, выделенного цветом cornsilk}$
-crimson | $\color{crimson}\text{Образец текста, выделенного цветом crimson}$
-cyan | $\color{cyan}\text{Образец текста, выделенного цветом cyan}$
-darkblue | $\color{darkblue}\text{Образец текста, выделенного цветом darkblue}$
-darkcyan | $\color{darkcyan}\text{Образец текста, выделенного цветом darkcyan}$
-darkgoldenrod | $\color{darkgoldenrod}\text{Образец текста, выделенного цветом darkgoldenrod}$
-darkgray | $\color{darkgray}\text{Образец текста, выделенного цветом darkgray}$
-darkgreen | $\color{darkgreen}\text{Образец текста, выделенного цветом darkgreen}$
-darkkhaki | $\color{darkkhaki}\text{Образец текста, выделенного цветом darkkhaki}$
-darkmagenta | $\color{darkmagenta}\text{Образец текста, выделенного цветом darkmagenta}$
-darkolivegreen | $\color{darkolivegreen}\text{Образец текста, выделенного цветом darkolivegreen}$
-darkorange | $\color{darkorange}\text{Образец текста, выделенного цветом darkorange}$
-darkorchid | $\color{darkorchid}\text{Образец текста, выделенного цветом darkorchid}$
-darkred | $\color{darkred}\text{Образец текста, выделенного цветом darkred}$
-darksalmon | $\color{darksalmon}\text{Образец текста, выделенного цветом darksalmon}$
-darkseagreen | $\color{darkseagreen}\text{Образец текста, выделенного цветом darkseagreen}$
-darkslateblue | $\color{darkslateblue}\text{Образец текста, выделенного цветом darkslateblue}$
-darkslategray | $\color{darkslategray}\text{Образец текста, выделенного цветом darkslategray}$
-darkturquoise | $\color{darkturquoise}\text{Образец текста, выделенного цветом darkturquoise}$
-darkviolet | $\color{darkviolet}\text{Образец текста, выделенного цветом darkviolet}$
-deeppink | $\color{deeppink}\text{Образец текста, выделенного цветом deeppink}$
-deepskyblue | $\color{deepskyblue}\text{Образец текста, выделенного цветом deepskyblue}$
-dimgray | $\color{dimgray}\text{Образец текста, выделенного цветом dimgray}$
-dodgerblue | $\color{dodgerblue}\text{Образец текста, выделенного цветом dodgerblue}$
-firebrick | $\color{firebrick}\text{Образец текста, выделенного цветом firebrick}$
-floralwhite | $\color{floralwhite}\text{Образец текста, выделенного цветом floralwhite}$
-forestgreen | $\color{forestgreen}\text{Образец текста, выделенного цветом forestgreen}$
-fuchsia | $\color{fuchsia}\text{Образец текста, выделенного цветом fuchsia}$
-gainsboro | $\color{gainsboro}\text{Образец текста, выделенного цветом gainsboro}$
-ghostwhite | $\color{ghostwhite}\text{Образец текста, выделенного цветом ghostwhite}$
-gold | $\color{gold}\text{Образец текста, выделенного цветом gold}$
-goldenrod | $\color{goldenrod}\text{Образец текста, выделенного цветом goldenrod}$
-gray | $\color{gray}\text{Образец текста, выделенного цветом gray}$
-green | $\color{green}\text{Образец текста, выделенного цветом green}$
-greenyellow | $\color{greenyellow}\text{Образец текста, выделенного цветом greenyellow}$
-honeydew | $\color{honeydew}\text{Образец текста, выделенного цветом honeydew}$
-hotpink | $\color{hotpink}\text{Образец текста, выделенного цветом hotpink}$
-indianred | $\color{indianred}\text{Образец текста, выделенного цветом indianred}$
-indigo | $\color{indigo}\text{Образец текста, выделенного цветом indigo}$
-ivory | $\color{ivory}\text{Образец текста, выделенного цветом ivory}$
-khaki | $\color{khaki}\text{Образец текста, выделенного цветом khaki}$
-lavender | $\color{lavender}\text{Образец текста, выделенного цветом lavender}$
-lavenderblush | $\color{lavenderblush}\text{Образец текста, выделенного цветом lavenderblush}$
-lawngreen | $\color{lawngreen}\text{Образец текста, выделенного цветом lawngreen}$
-lemonchiffon | $\color{lemonchiffon}\text{Образец текста, выделенного цветом lemonchiffon}$
-lightblue | $\color{lightblue}\text{Образец текста, выделенного цветом lightblue}$
-lightcoral | $\color{lightcoral}\text{Образец текста, выделенного цветом lightcoral}$
-lightcyan | $\color{lightcyan}\text{Образец текста, выделенного цветом lightcyan}$
-lightgoldenrodyellow | $\color{lightgoldenrodyellow}\text{Образец текста, выделенного цветом lightgoldenrodyellow}$
-lightgreen | $\color{lightgreen}\text{Образец текста, выделенного цветом lightgreen}$
-lightgrey | $\color{lightgrey}\text{Образец текста, выделенного цветом lightgrey}$
-lightpink | $\color{lightpink}\text{Образец текста, выделенного цветом lightpink}$
-lightsalmon | $\color{lightsalmon}\text{Образец текста, выделенного цветом lightsalmon}$
-lightseagreen | $\color{lightseagreen}\text{Образец текста, выделенного цветом lightseagreen}$
-lightskyblue | $\color{lightskyblue}\text{Образец текста, выделенного цветом lightskyblue}$
-lightslategray | $\color{lightslategray}\text{Образец текста, выделенного цветом lightslategray}$
-lightsteelblue | $\color{lightsteelblue}\text{Образец текста, выделенного цветом lightsteelblue}$
-lightyellow | $\color{lightyellow}\text{Образец текста, выделенного цветом lightyellow}$
-lime | $\color{lime}\text{Образец текста, выделенного цветом lime}$
-limegreen | $\color{limegreen}\text{Образец текста, выделенного цветом limegreen}$
-linen | $\color{linen}\text{Образец текста, выделенного цветом linen}$
-magenta | $\color{magenta}\text{Образец текста, выделенного цветом magenta}$
-maroon | $\color{maroon}\text{Образец текста, выделенного цветом maroon}$
-mediumaquamarine | $\color{mediumaquamarine}\text{Образец текста, выделенного цветом mediumaquamarine}$
-mediumblue | $\color{mediumblue}\text{Образец текста, выделенного цветом mediumblue}$
-mediumorchid | $\color{mediumorchid}\text{Образец текста, выделенного цветом mediumorchid}$
-mediumpurple | $\color{mediumpurple}\text{Образец текста, выделенного цветом mediumpurple}$
-mediumseagreen | $\color{mediumseagreen}\text{Образец текста, выделенного цветом mediumseagreen}$
-mediumslateblue | $\color{mediumslateblue}\text{Образец текста, выделенного цветом mediumslateblue}$
-mediumspringgreen | $\color{mediumspringgreen}\text{Образец текста, выделенного цветом mediumspringgreen}$
-mediumturquoise | $\color{mediumturquoise}\text{Образец текста, выделенного цветом mediumturquoise}$
-mediumvioletred | $\color{mediumvioletred}\text{Образец текста, выделенного цветом mediumvioletred}$
-midnightblue | $\color{midnightblue}\text{Образец текста, выделенного цветом midnightblue}$
-mintcream | $\color{mintcream}\text{Образец текста, выделенного цветом mintcream}$
-mistyrose | $\color{mistyrose}\text{Образец текста, выделенного цветом mistyrose}$
-moccasin | $\color{moccasin}\text{Образец текста, выделенного цветом moccasin}$
-navajowhite | $\color{navajowhite}\text{Образец текста, выделенного цветом navajowhite}$
-navy | $\color{navy}\text{Образец текста, выделенного цветом navy}$
-oldlace | $\color{oldlace}\text{Образец текста, выделенного цветом oldlace}$
-olive | $\color{olive}\text{Образец текста, выделенного цветом olive}$
-olivedrab | $\color{olivedrab}\text{Образец текста, выделенного цветом olivedrab}$
-orange | $\color{orange}\text{Образец текста, выделенного цветом orange}$
-orangered | $\color{orangered}\text{Образец текста, выделенного цветом orangered}$
-orchid | $\color{orchid}\text{Образец текста, выделенного цветом orchid}$
-palegoldenrod | $\color{palegoldenrod}\text{Образец текста, выделенного цветом palegoldenrod}$
-palegreen | $\color{palegreen}\text{Образец текста, выделенного цветом palegreen}$
-paleturquoise | $\color{paleturquoise}\text{Образец текста, выделенного цветом paleturquoise}$
-palevioletred | $\color{palevioletred}\text{Образец текста, выделенного цветом palevioletred}$
-papayawhip | $\color{papayawhip}\text{Образец текста, выделенного цветом papayawhip}$
-peachpuff | $\color{peachpuff}\text{Образец текста, выделенного цветом peachpuff}$
-peru | $\color{peru}\text{Образец текста, выделенного цветом peru}$
-pink | $\color{pink}\text{Образец текста, выделенного цветом pink}$
-plum | $\color{plum}\text{Образец текста, выделенного цветом plum}$
-powderblue | $\color{powderblue}\text{Образец текста, выделенного цветом powderblue}$
-purple | $\color{purple}\text{Образец текста, выделенного цветом purple}$
-red | $\color{red}\text{Образец текста, выделенного цветом red}$
-rosybrown | $\color{rosybrown}\text{Образец текста, выделенного цветом rosybrown}$
-royalblue | $\color{royalblue}\text{Образец текста, выделенного цветом royalblue}$
-saddlebrown | $\color{saddlebrown}\text{Образец текста, выделенного цветом saddlebrown}$
-salmon | $\color{salmon}\text{Образец текста, выделенного цветом salmon}$
-sandybrown | $\color{sandybrown}\text{Образец текста, выделенного цветом sandybrown}$
-seagreen | $\color{seagreen}\text{Образец текста, выделенного цветом seagreen}$
-seashell | $\color{seashell}\text{Образец текста, выделенного цветом seashell}$
-sienna | $\color{sienna}\text{Образец текста, выделенного цветом sienna}$
-silver | $\color{silver}\text{Образец текста, выделенного цветом silver}$
-skyblue | $\color{skyblue}\text{Образец текста, выделенного цветом skyblue}$
-slateblue | $\color{slateblue}\text{Образец текста, выделенного цветом slateblue}$
-slategray | $\color{slategray}\text{Образец текста, выделенного цветом slategray}$
-snow | $\color{snow}\text{Образец текста, выделенного цветом snow}$
-springgreen | $\color{springgreen}\text{Образец текста, выделенного цветом springgreen}$
-steelblue | $\color{steelblue}\text{Образец текста, выделенного цветом steelblue}$
-tan | $\color{tan}\text{Образец текста, выделенного цветом tan}$
-teal | $\color{teal}\text{Образец текста, выделенного цветом teal}$
-thistle | $\color{thistle}\text{Образец текста, выделенного цветом thistle}$
-tomato | $\color{tomato}\text{Образец текста, выделенного цветом tomato}$
-turquoise | $\color{turquoise}\text{Образец текста, выделенного цветом turquoise}$
-violet | $\color{violet}\text{Образец текста, выделенного цветом violet}$
-wheat | $\color{wheat}\text{Образец текста, выделенного цветом wheat}$
-white | $\color{white}\text{Образец текста, выделенного цветом white}$
-whitesmoke | $\color{whitesmoke}\text{Образец текста, выделенного цветом whitesmoke}$
-yellow | $\color{yellow}\text{Образец текста, выделенного цветом yellow}$
-yellowgreen | $\color{yellowgreen}\text{Образец текста, выделенного цветом yellowgreen}$
+Палитра | Color | Цвет | Образец
+:------ |:----- |:---- |:-------
+$\color{AliceBlue}\text{█████}$ | AliceBlue            | Голубая Элис | $\color{AliceBlue}\text{Текст цвета AliceBlue}$
+$\color{AntiqueWhite}\text{█████}$ | AntiqueWhite         | Белый антик | $\color{AntiqueWhite}\text{Текст цвета AntiqueWhite}$
+$\color{Aqua}\text{█████}$ | Aqua                 | Циан, Цвет морской волны | $\color{Aqua}\text{Текст цвета Aqua}$
+$\color{Aquamarine}\text{█████}$ | Aquamarine           | Аквамариновый | $\color{Aquamarine}\text{Текст цвета Aquamarine}$
+$\color{Azure}\text{█████}$ | Azure                | Небесная лазурь | $\color{Azure}\text{Текст цвета Azure}$
+$\color{Beige}\text{█████}$ | Beige                | Бежевый | $\color{Beige}\text{Текст цвета Beige}$
+$\color{Bisque}\text{█████}$ | Bisque               | Бисквитный | $\color{Bisque}\text{Текст цвета Bisque}$
+$\color{BlanchedAlmond}\text{█████}$ | BlanchedAlmond       | Очищенный миндаль | $\color{BlanchedAlmond}\text{Текст цвета BlanchedAlmond}$
+$\color{Blue}\text{█████}$ | Blue                 | Синий | $\color{Blue}\text{Текст цвета Blue}$
+$\color{BlueViolet}\text{█████}$ | BlueViolet           | Сине-лиловый | $\color{BlueViolet}\text{Текст цвета BlueViolet}$
+$\color{Brown}\text{█████}$ | Brown                | Коричнево-бордовый | $\color{Brown}\text{Текст цвета Brown}$
+$\color{BurlyWood}\text{█████}$ | BurlyWood            | Песочно-коричневый | $\color{BurlyWood}\text{Текст цвета BurlyWood}$
+$\color{CadetBlue}\text{█████}$ | CadetBlue            | Кадетский голубой | $\color{CadetBlue}\text{Текст цвета CadetBlue}$
+$\color{Chartreuse}\text{█████}$ | Chartreuse           | Шартрез, Ядовито-зеленый | $\color{Chartreuse}\text{Текст цвета Chartreuse}$
+$\color{Chocolate}\text{█████}$ | Chocolate            | Шоколадный | $\color{Chocolate}\text{Текст цвета Chocolate}$
+$\color{Coral}\text{█████}$ | Coral                | Коралловый | $\color{Coral}\text{Текст цвета Coral}$
+$\color{Cornflower}\text{█████}$ | Cornflower           | Васильковый Крайола | $\color{Cornflower}\text{Текст цвета Cornflower}$
+$\color{Cornsilk}\text{█████}$ | Cornsilk             | Кукурузный волос | $\color{Cornsilk}\text{Текст цвета Cornsilk}$
+$\color{Crimson}\text{█████}$ | Crimson              | Малиновый | $\color{Crimson}\text{Текст цвета Crimson}$
+$\color{Cyan}\text{█████}$ | Cyan                 | Циан, Цвет морской волны | $\color{Cyan}\text{Текст цвета Cyan}$
+$\color{DarkBlue}\text{█████}$ | DarkBlue             | Темный ультрамариновый | $\color{DarkBlue}\text{Текст цвета DarkBlue}$
+$\color{DarkCyan}\text{█████}$ | DarkCyan             | Темный циан | $\color{DarkCyan}\text{Текст цвета DarkCyan}$
+$\color{DarkGoldenrod}\text{█████}$ | DarkGoldenRod        | Темный золотарник (Темно-золотой) | $\color{DarkGoldenrod}\text{Текст цвета DarkGoldenrod}$
+$\color{DarkGray}\text{█████}$ | DarkGray             | Темно-серый | $\color{DarkGray}\text{Текст цвета DarkGray}$
+$\color{DarkGreen}\text{█████}$ | DarkGreen            | Травяной (Очень темный лимонный зеленый) | $\color{DarkGreen}\text{Текст цвета DarkGreen}$
+$\color{DarkKhaki}\text{█████}$ | DarkKhaki            | Темный хаки | $\color{DarkKhaki}\text{Текст цвета DarkKhaki}$
+$\color{DarkMagenta}\text{█████}$ | DarkMagenta          | Темная маджента | $\color{DarkMagenta}\text{Текст цвета DarkMagenta}$
+$\color{DarkOliveGreen}\text{█████}$ | DarkOliveGreen       | Темный оливково-зеленый | $\color{DarkOliveGreen}\text{Текст цвета DarkOliveGreen}$
+$\color{DarkOrange}\text{█████}$ | DarkOrange           | Темно-оранжевый | $\color{DarkOrange}\text{Текст цвета DarkOrange}$
+$\color{DarkOrchid}\text{█████}$ | DarkOrchid           | Темная орхидея | $\color{DarkOrchid}\text{Текст цвета DarkOrchid}$
+$\color{DarkRed}\text{█████}$ | DarkRed              | Темно-красный | $\color{DarkRed}\text{Текст цвета DarkRed}$
+$\color{DarkSalmon}\text{█████}$ | DarkSalmon           | Темный сомон | $\color{DarkSalmon}\text{Текст цвета DarkSalmon}$
+$\color{DarkSeaGreen}\text{█████}$ | DarkSeaGreen         | Темное зеленое море | $\color{DarkSeaGreen}\text{Текст цвета DarkSeaGreen}$
+$\color{DarkSlateBlue}\text{█████}$ | DarkSlateBlue        | Темный аспидно-синий | $\color{DarkSlateBlue}\text{Текст цвета DarkSlateBlue}$
+$\color{DarkSlateGray}\text{█████}$ | DarkSlateGray        | Аспидно-серый | $\color{DarkSlateGray}\text{Текст цвета DarkSlateGray}$
+$\color{DarkTurquoise}\text{█████}$ | DarkTurquoise        | Темно-бирюзовый | $\color{DarkTurquoise}\text{Текст цвета DarkTurquoise}$
+$\color{DarkViolet}\text{█████}$ | DarkViolet           | Темно-фиолетовый | $\color{DarkViolet}\text{Текст цвета DarkViolet}$
+$\color{DeepPink}\text{█████}$ | DeepPink             | Глубокий розовый | $\color{DeepPink}\text{Текст цвета DeepPink}$
+$\color{DeepSkyBlue}\text{█████}$ | DeepSkyBlue          | Голубой (Морозное небо) | $\color{DeepSkyBlue}\text{Текст цвета DeepSkyBlue}$
+$\color{DimGray}\text{█████}$ | DimGray              | Тусклый серый | $\color{DimGray}\text{Текст цвета DimGray}$
+$\color{DodgerBlue}\text{█████}$ | DodgerBlue           | Защитно-синий | $\color{DodgerBlue}\text{Текст цвета DodgerBlue}$
+$\color{FireBrick}\text{█████}$ | FireBrick            | Огнеупорный кирпич | $\color{FireBrick}\text{Текст цвета FireBrick}$
+$\color{FloralWhite}\text{█████}$ | FloralWhite          | Цветочный белый | $\color{FloralWhite}\text{Текст цвета FloralWhite}$
+$\color{ForestGreen}\text{█████}$ | ForestGreen          | Лесной зеленый | $\color{ForestGreen}\text{Текст цвета ForestGreen}$
+$\color{Fuchsia}\text{█████}$ | Fuchsia              | Маджента, Фуксия (Пурпурный) | $\color{Fuchsia}\text{Текст цвета Fuchsia}$
+$\color{Gainsboro}\text{█████}$ | Gainsboro            | Гейнсборо | $\color{Gainsboro}\text{Текст цвета Gainsboro}$
+$\color{GhostWhite}\text{█████}$ | GhostWhite           | Призрачно-белый | $\color{GhostWhite}\text{Текст цвета GhostWhite}$
+$\color{Gold}\text{█████}$ | Gold                 | Золотой (Золотистый) | $\color{Gold}\text{Текст цвета Gold}$
+$\color{Goldenrod}\text{█████}$ | Goldenrod            | Золотисто-березовый | $\color{Goldenrod}\text{Текст цвета Goldenrod}$
+$\color{Gray}\text{█████}$ | Gray                 | Серый | $\color{Gray}\text{Текст цвета Gray}$
+$\color{Green}\text{█████}$ | Green                | Зеленый | $\color{Green}\text{Текст цвета Green}$
+$\color{GreenYellow}\text{█████}$ | GreenYellow          | Зелено-желтый | $\color{GreenYellow}\text{Текст цвета GreenYellow}$
+$\color{Honeydew}\text{█████}$ | Honeydew             | Медовая роса | $\color{Honeydew}\text{Текст цвета Honeydew}$
+$\color{HotPink}\text{█████}$ | HotPink              | Ярко-розовый | $\color{HotPink}\text{Текст цвета HotPink}$
+$\color{IndianRed}\text{█████}$ | IndianRed            | Индийский красный, каштановый | $\color{IndianRed}\text{Текст цвета IndianRed}$
+$\color{Indigo}\text{█████}$ | Indigo               | Индиго | $\color{Indigo}\text{Текст цвета Indigo}$
+$\color{Ivory}\text{█████}$ | Ivory                | Слоновая кость | $\color{Ivory}\text{Текст цвета Ivory}$
+$\color{Khaki}\text{█████}$ | Khaki                | Светлый хаки | $\color{Khaki}\text{Текст цвета Khaki}$
+$\color{Lavender}\text{█████}$ | Lavender             | Лаванда (Лавандовый) | $\color{Lavender}\text{Текст цвета Lavender}$
+$\color{LavenderBlush}\text{█████}$ | LavenderBlush        | Розово-лавандовый | $\color{LavenderBlush}\text{Текст цвета LavenderBlush}$
+$\color{LawnGreen}\text{█████}$ | LawnGreen            | Зеленая лужайка | $\color{LawnGreen}\text{Текст цвета LawnGreen}$
+$\color{LemonChiffon}\text{█████}$ | LemonChiffon         | Лимонно-кремовый | $\color{LemonChiffon}\text{Текст цвета LemonChiffon}$
+$\color{LightBlue}\text{█████}$ | LightBlue            | Светло-голубой | $\color{LightBlue}\text{Текст цвета LightBlue}$
+$\color{LightCoral}\text{█████}$ | LightCoral           | Светлый коралловый | $\color{LightCoral}\text{Текст цвета LightCoral}$
+$\color{LightCyan}\text{█████}$ | LightCyan            | Светлый циан | $\color{LightCyan}\text{Текст цвета LightCyan}$
+$\color{LightGoldenrodYellow}\text{█████}$ | LightGoldenrodYellow | Светло-желтый золотистый | $\color{LightGoldenrodYellow}\text{Текст цвета LightGoldenrodYellow}$
+$\color{LightGreen}\text{█████}$ | LightGreen           | Светло-зеленый | $\color{LightGreen}\text{Текст цвета LightGreen}$
+$\color{LightGray}\text{█████}$ | LightGray            | Светло-серый | $\color{LightGray}\text{Текст цвета LightGray}$
+$\color{LightPink}\text{█████}$ | LightPink            | Светло-розовый | $\color{LightPink}\text{Текст цвета LightPink}$
+$\color{LightSalmon}\text{█████}$ | LightSalmon          | Светлый сомон | $\color{LightSalmon}\text{Текст цвета LightSalmon}$
+$\color{LightSeaGreen}\text{█████}$ | LightSeaGreen        | Светлое зеленое море | $\color{LightSeaGreen}\text{Текст цвета LightSeaGreen}$
+$\color{LightSkyBlue}\text{█████}$ | LightSkyBlue         | Светлый небесно-голубой | $\color{LightSkyBlue}\text{Текст цвета LightSkyBlue}$
+$\color{LightSlateGray}\text{█████}$ | LightSlateGray       | Светлый аспидно-серый | $\color{LightSlateGray}\text{Текст цвета LightSlateGray}$
+$\color{LightSteelBlue}\text{█████}$ | LightSteelBlue       | Светло-стальной синий | $\color{LightSteelBlue}\text{Текст цвета LightSteelBlue}$
+$\color{LightYellow}\text{█████}$ | LightYellow          | Светло-желтый | $\color{LightYellow}\text{Текст цвета LightYellow}$
+$\color{Lime}\text{█████}$ | Lime                 | Лайм | $\color{Lime}\text{Текст цвета Lime}$
+$\color{LimeGreen}\text{█████}$ | LimeGreen            | Лаймово-зеленый | $\color{LimeGreen}\text{Текст цвета LimeGreen}$
+$\color{Linen}\text{█████}$ | Linen                | Льняной | $\color{Linen}\text{Текст цвета Linen}$
+$\color{Magenta}\text{█████}$ | Magenta              | Маджента, Фуксия (Пурпурный) | $\color{Magenta}\text{Текст цвета Magenta}$
+$\color{Maroon}\text{█████}$ | Maroon               | Коричнево-малиновый | $\color{Maroon}\text{Текст цвета Maroon}$
+$\color{MediumAquamarine}\text{█████}$ | MediumAquamarine     | Умеренный аквамариновый | $\color{MediumAquamarine}\text{Текст цвета MediumAquamarine}$
+$\color{MediumBlue}\text{█████}$ | MediumBlue           | Умеренный синий | $\color{MediumBlue}\text{Текст цвета MediumBlue}$
+$\color{MediumOrchid}\text{█████}$ | MediumOrchid         | Умеренный цвет орхидеи | $\color{MediumOrchid}\text{Текст цвета MediumOrchid}$
+$\color{MediumPurple}\text{█████}$ | MediumPurple         | Умеренный пурпурный | $\color{MediumPurple}\text{Текст цвета MediumPurple}$
+$\color{MediumSeaGreen}\text{█████}$ | MediumSeaGreen       | Умеренно-зеленое море | $\color{MediumSeaGreen}\text{Текст цвета MediumSeaGreen}$
+$\color{MediumSlateBlue}\text{█████}$ | MediumSlateBlue      | Умеренный аспидно-синий | $\color{MediumSlateBlue}\text{Текст цвета MediumSlateBlue}$
+$\color{MediumSpringGreen}\text{█████}$ | MediumSpringGreen    | Умеренный весенний зеленый | $\color{MediumSpringGreen}\text{Текст цвета MediumSpringGreen}$
+$\color{MediumTurquoise}\text{█████}$ | MediumTurquoise      | Умеренно-бирюзовый | $\color{MediumTurquoise}\text{Текст цвета MediumTurquoise}$
+$\color{MediumVioletRed}\text{█████}$ | MediumVioletRed      | Умеренный фиолетово-красный | $\color{MediumVioletRed}\text{Текст цвета MediumVioletRed}$
+$\color{MidnightBlue}\text{█████}$ | MidnightBlue         | Полуночный синий | $\color{MidnightBlue}\text{Текст цвета MidnightBlue}$
+$\color{MintCream}\text{█████}$ | MintCream            | Мятно-кремовый | $\color{MintCream}\text{Текст цвета MintCream}$
+$\color{MistyRose}\text{█████}$ | MistyRose            | Тускло-розовый | $\color{MistyRose}\text{Текст цвета MistyRose}$
+$\color{Moccasin}\text{█████}$ | Moccasin             | Мокасиновый | $\color{Moccasin}\text{Текст цвета Moccasin}$
+$\color{NavajoWhite}\text{█████}$ | NavajoWhite          | Белый навахо | $\color{NavajoWhite}\text{Текст цвета NavajoWhite}$
+$\color{Navy}\text{█████}$ | Navy                 | Темно-синий (Цвет формы морских офицеров) | $\color{Navy}\text{Текст цвета Navy}$
+$\color{OldLace}\text{█████}$ | OldLace              | Старое кружево | $\color{OldLace}\text{Текст цвета OldLace}$
+$\color{Olive}\text{█████}$ | Olive                | Оливковый | $\color{Olive}\text{Текст цвета Olive}$
+$\color{OliveDrab}\text{█████}$ | OliveDrab            | Нежно-оливковый | $\color{OliveDrab}\text{Текст цвета OliveDrab}$
+$\color{Orange}\text{█████}$ | Orange               | Оранжевый | $\color{Orange}\text{Текст цвета Orange}$
+$\color{OrangeRed}\text{█████}$ | OrangeRed            | Оранжево-красный | $\color{OrangeRed}\text{Текст цвета OrangeRed}$
+$\color{Orchid}\text{█████}$ | Orchid               | Орхидея | $\color{Orchid}\text{Текст цвета Orchid}$
+$\color{PaleGoldenrod}\text{█████}$ | PaleGoldenrod        | Бледно-золотистый | $\color{PaleGoldenrod}\text{Текст цвета PaleGoldenrod}$
+$\color{PaleGreen}\text{█████}$ | PaleGreen            | Бледный зеленый | $\color{PaleGreen}\text{Текст цвета PaleGreen}$
+$\color{PaleTurquoise}\text{█████}$ | PaleTurquoise        | Бледно-синий | $\color{PaleTurquoise}\text{Текст цвета PaleTurquoise}$
+$\color{PaleVioletRed}\text{█████}$ | PaleVioletRed        | Лиловый | $\color{PaleVioletRed}\text{Текст цвета PaleVioletRed}$
+$\color{PapayaWhip}\text{█████}$ | PapayaWhip           | Побег папайи | $\color{PapayaWhip}\text{Текст цвета PapayaWhip}$
+$\color{PeachPuff}\text{█████}$ | PeachPuff            | Темно-персиковый | $\color{PeachPuff}\text{Текст цвета PeachPuff}$
+$\color{Peru}\text{█████}$ | Peru                 | Перу | $\color{Peru}\text{Текст цвета Peru}$
+$\color{Pink}\text{█████}$ | Pink                 | Розовый | $\color{Pink}\text{Текст цвета Pink}$
+$\color{Plum}\text{█████}$ | Plum                 | Светлая слива | $\color{Plum}\text{Текст цвета Plum}$
+$\color{PowderBlue}\text{█████}$ | PowderBlue           | Пыльный голубой | $\color{PowderBlue}\text{Текст цвета PowderBlue}$
+$\color{Purple}\text{█████}$ | Purple               | Пурпурный | $\color{Purple}\text{Текст цвета Purple}$
+$\color{Red}\text{█████}$ | Red                  | Красный | $\color{Red}\text{Текст цвета Red}$
+$\color{RosyBrown}\text{█████}$ | RosyBrown            | Розово-коричневый | $\color{RosyBrown}\text{Текст цвета RosyBrown}$
+$\color{RoyalBlue}\text{█████}$ | RoyalBlue            | Королевский синий | $\color{RoyalBlue}\text{Текст цвета RoyalBlue}$
+$\color{SaddleBrown}\text{█████}$ | SaddleBrown          | Коричневый цвета кожанного седла для лошади | $\color{SaddleBrown}\text{Текст цвета SaddleBrown}$
+$\color{Salmon}\text{█████}$ | Salmon               | Сомон | $\color{Salmon}\text{Текст цвета Salmon}$
+$\color{SandyBrown}\text{█████}$ | SandyBrown           | Красный песок | $\color{SandyBrown}\text{Текст цвета SandyBrown}$
+$\color{SeaGreen}\text{█████}$ | SeaGreen             | Зеленое море | $\color{SeaGreen}\text{Текст цвета SeaGreen}$
+$\color{Seashell}\text{█████}$ | Seashell             | Цвет морской раковины (Морская пена) | $\color{Seashell}\text{Текст цвета Seashell}$
+$\color{Sienna}\text{█████}$ | Sienna               | Сиена | $\color{Sienna}\text{Текст цвета Sienna}$
+$\color{Silver}\text{█████}$ | Silver               | Серебряный | $\color{Silver}\text{Текст цвета Silver}$
+$\color{SkyBlue}\text{█████}$ | SkyBlue              | Городское небо (Пасмурно-небесный) | $\color{SkyBlue}\text{Текст цвета SkyBlue}$
+$\color{SlateBlue}\text{█████}$ | SlateBlue            | Аспидно-синий | $\color{SlateBlue}\text{Текст цвета SlateBlue}$
+$\color{SlateGray}\text{█████}$ | SlateGray            | Серый шифер, аспидно-серый | $\color{SlateGray}\text{Текст цвета SlateGray}$
+$\color{Snow}\text{█████}$ | Snow                 | Белоснежный | $\color{Snow}\text{Текст цвета Snow}$
+$\color{SpringGreen}\text{█████}$ | SpringGreen          | Весенне-зеленый (Зеленая весна) | $\color{SpringGreen}\text{Текст цвета SpringGreen}$
+$\color{SteelBlue}\text{█████}$ | SteelBlue            | Синяя сталь | $\color{SteelBlue}\text{Текст цвета SteelBlue}$
+$\color{Tan}\text{█████}$ | Tan                  | Цвет загара (Желто-коричневый) | $\color{Tan}\text{Текст цвета Tan}$
+$\color{Teal}\text{█████}$ | Teal                 | Цвет окраски птицы чирок (Сине-зеленый) | $\color{Teal}\text{Текст цвета Teal}$
+$\color{Thistle}\text{█████}$ | Thistle              | Чертополох | $\color{Thistle}\text{Текст цвета Thistle}$
+$\color{Tomato}\text{█████}$ | Tomato               | Томатный | $\color{Tomato}\text{Текст цвета Tomato}$
+$\color{Turquoise}\text{█████}$ | Turquoise            | Светло-бирюзовый | $\color{Turquoise}\text{Текст цвета Turquoise}$
+$\color{Violet}\text{█████}$ | Violet               | Розово-фиолетовый | $\color{Violet}\text{Текст цвета Violet}$
+$\color{Wheat}\text{█████}$ | Wheat                | Пшеничный | $\color{Wheat}\text{Текст цвета Wheat}$
+$\color{White}\text{█████}$ | White                | Белый | $\color{White}\text{Текст цвета White}$
+$\color{WhiteSmoke}\text{█████}$ | WhiteSmoke           | Дымчато-белый | $\color{WhiteSmoke}\text{Текст цвета WhiteSmoke}$
+$\color{Yellow}\text{█████}$ | Yellow               | Желтый | $\color{Yellow}\text{Текст цвета Yellow}$
+$\color{YellowGreen}\text{█████}$ | YellowGreen          | Желто-зеленый | $\color{YellowGreen}\text{Текст цвета YellowGreen}$
 
 _Источник: Игнат Александров, Словарь цветов. Формат DSL, версия 1._  
