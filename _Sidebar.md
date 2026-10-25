@@ -122,3 +122,7 @@
 - [Коды локалей Microsoft](Languages#коды-локалей-microsoft)  
 - [Кодовые страницы ANSI в Windows](Languages#кодовые-страницы-ansi-в-windows)  
 </details>
+<details><summary>Сопутствующие сведения</summary>
+
+- [Поиск и индексирование в Lingvo](SearchIndex)  
+</details>
